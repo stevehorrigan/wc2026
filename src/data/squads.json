@@ -1,6 +1,6 @@
 {
   "eng": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Thomas Tuchel",
     "players": [
@@ -550,7 +550,7 @@
     ]
   },
   "bra": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Dorival Júnior",
     "players": [
@@ -1132,7 +1132,7 @@
     ]
   },
   "fra": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Didier Deschamps",
     "players": [
@@ -1552,7 +1552,7 @@
       {
         "name": "Randal Kolo Muani",
         "position": "FWD",
-        "age": 27,
+        "age": 28,
         "dob": "1998-12-05",
         "caps": 32,
         "goals": 9,
@@ -1592,7 +1592,7 @@
     ]
   },
   "arg": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Lionel Scaloni",
     "players": [
@@ -2177,7 +2177,7 @@
     ]
   },
   "esp": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Luis de la Fuente",
     "players": [
@@ -2737,7 +2737,7 @@
     ]
   },
   "deu": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Julian Nagelsmann",
     "players": [
@@ -3317,7 +3317,7 @@
     ]
   },
   "prt": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Roberto Martínez",
     "players": [
@@ -3767,7 +3767,7 @@
     ]
   },
   "nld": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Ronald Koeman",
     "players": [
@@ -4217,7 +4217,7 @@
     ]
   },
   "usa": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Mauricio Pochettino",
     "players": [
@@ -4767,7 +4767,7 @@
     ]
   },
   "mex": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Javier Aguirre",
     "players": [
@@ -5347,7 +5347,7 @@
     ]
   },
   "sco": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Steve Clarke",
     "players": [
@@ -5847,7 +5847,7 @@
     ]
   },
   "hti": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Marc Collat",
     "players": [
@@ -6267,7 +6267,7 @@
     ]
   },
   "pry": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Alfaro Moreno",
     "players": [
@@ -6850,7 +6850,7 @@
     ]
   },
   "aus": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Tony Popovic",
     "players": [
@@ -7430,7 +7430,7 @@
     ]
   },
   "cuw": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Dick Advocaat",
     "players": [
@@ -7767,7 +7767,7 @@
     ]
   },
   "ecu": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Sebastián Beccacece",
     "players": [
@@ -8290,7 +8290,7 @@
     ]
   },
   "rsa": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Hugo Broos",
     "players": [
@@ -8873,7 +8873,7 @@
     ]
   },
   "kor": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Hong Myung-bo",
     "players": [
@@ -8924,7 +8924,7 @@
       {
         "name": "Seol Young-woo",
         "position": "DEF",
-        "age": 27,
+        "age": 28,
         "dob": "1998-12-05",
         "caps": 41,
         "goals": 0,
@@ -9386,7 +9386,7 @@
     ]
   },
   "can": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Jesse Marsch",
     "players": [
@@ -9966,7 +9966,7 @@
     ]
   },
   "egy": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Hossam Hassan",
     "players": [
@@ -10265,36 +10265,6 @@
         "tier": "extended"
       },
       {
-        "name": "Mohamed Awad",
-        "position": "GK",
-        "age": 34,
-        "dob": "1992-07-06",
-        "caps": 4,
-        "goals": 0,
-        "club": "Zamalek",
-        "tier": "extended"
-      },
-      {
-        "name": "Mohamed Bassam",
-        "position": "GK",
-        "age": 35,
-        "dob": "1990-12-25",
-        "caps": 3,
-        "goals": 0,
-        "club": "Ceramica Cleopatra",
-        "tier": "extended"
-      },
-      {
-        "name": "Ali Lotfi",
-        "position": "GK",
-        "age": 37,
-        "dob": "1989-10-01",
-        "caps": 1,
-        "goals": 0,
-        "club": "ZED",
-        "tier": "extended"
-      },
-      {
         "name": "Mohamed Hamdy",
         "position": "DEF",
         "age": 31,
@@ -10302,16 +10272,6 @@
         "caps": 36,
         "goals": 1,
         "club": "Pyramids",
-        "tier": "extended"
-      },
-      {
-        "name": "El-Wensh",
-        "position": "DEF",
-        "age": 31,
-        "dob": "1995-06-01",
-        "caps": 27,
-        "goals": 5,
-        "club": "Zamalek",
         "tier": "extended"
       },
       {
@@ -10345,56 +10305,6 @@
         "tier": "extended"
       },
       {
-        "name": "Karim Fouad",
-        "position": "DEF",
-        "age": 27,
-        "dob": "1999-10-01",
-        "caps": 3,
-        "goals": 0,
-        "club": "Al Ahly",
-        "tier": "extended"
-      },
-      {
-        "name": "Yassin Marei",
-        "position": "DEF",
-        "age": 25,
-        "dob": "2001-11-07",
-        "caps": 3,
-        "goals": 0,
-        "club": "Al Ahly",
-        "tier": "extended"
-      },
-      {
-        "name": "Yehia Zakaria",
-        "position": "DEF",
-        "age": 24,
-        "dob": "2001-12-20",
-        "caps": 3,
-        "goals": 0,
-        "club": "Ghazl El Mahalla",
-        "tier": "extended"
-      },
-      {
-        "name": "Karim El Eraki",
-        "position": "DEF",
-        "age": 29,
-        "dob": "1997-11-29",
-        "caps": 2,
-        "goals": 0,
-        "club": "Al Masry",
-        "tier": "extended"
-      },
-      {
-        "name": "Ragab Nabil",
-        "position": "DEF",
-        "age": 33,
-        "dob": "1993-01-05",
-        "caps": 2,
-        "goals": 0,
-        "club": "Ceramica Cleopatra",
-        "tier": "extended"
-      },
-      {
         "name": "Mohamed Ismail",
         "position": "DEF",
         "age": 27,
@@ -10402,36 +10312,6 @@
         "caps": 1,
         "goals": 0,
         "club": "Zamalek",
-        "tier": "extended"
-      },
-      {
-        "name": "Ahmed Hany",
-        "position": "DEF",
-        "age": 29,
-        "dob": "1997-05-19",
-        "caps": 1,
-        "goals": 0,
-        "club": "Ceramica Cleopatra",
-        "tier": "extended"
-      },
-      {
-        "name": "Hady Reyad",
-        "position": "DEF",
-        "age": 28,
-        "dob": "1998-06-10",
-        "caps": 0,
-        "goals": 0,
-        "club": "Al Ahly",
-        "tier": "extended"
-      },
-      {
-        "name": "Mohamed Elneny",
-        "position": "MID",
-        "age": 34,
-        "dob": "1992-07-11",
-        "caps": 105,
-        "goals": 8,
-        "club": "Levadiakos",
         "tier": "extended"
       },
       {
@@ -10452,46 +10332,6 @@
         "caps": 67,
         "goals": 3,
         "club": "Al-Wakrah",
-        "tier": "extended"
-      },
-      {
-        "name": "Amr El Solia",
-        "position": "MID",
-        "age": 36,
-        "dob": "1990-04-02",
-        "caps": 54,
-        "goals": 1,
-        "club": "Ceramica Cleopatra",
-        "tier": "extended"
-      },
-      {
-        "name": "Afsha",
-        "position": "MID",
-        "age": 30,
-        "dob": "1996-03-06",
-        "caps": 24,
-        "goals": 6,
-        "club": "Al Ahly",
-        "tier": "extended"
-      },
-      {
-        "name": "Mostafa Saad",
-        "position": "MID",
-        "age": 25,
-        "dob": "2001-08-22",
-        "caps": 18,
-        "goals": 1,
-        "club": "ZED",
-        "tier": "extended"
-      },
-      {
-        "name": "Akram Tawfik",
-        "position": "MID",
-        "age": 29,
-        "dob": "1997-11-08",
-        "caps": 15,
-        "goals": 1,
-        "club": "Al Ahly",
         "tier": "extended"
       },
       {
@@ -10525,29 +10365,59 @@
         "tier": "extended"
       },
       {
-        "name": "Mido Gaber",
-        "position": "MID",
-        "age": 31,
-        "dob": "1995-05-09",
-        "caps": 4,
-        "goals": 1,
-        "club": "Al Mokawloon Al Arab",
+        "name": "Mostafa Mohamed",
+        "position": "FWD",
+        "age": 29,
+        "dob": "1997-11-28",
+        "caps": 61,
+        "goals": 14,
+        "club": "Konyaspor",
         "tier": "extended"
       },
       {
-        "name": "Ghanam Mohamed",
-        "position": "MID",
-        "age": 29,
-        "dob": "1997-03-12",
-        "caps": 4,
+        "name": "Salah Mohsen",
+        "position": "FWD",
+        "age": 28,
+        "dob": "1998-09-01",
+        "caps": 10,
+        "goals": 1,
+        "club": "Al Masry",
+        "tier": "extended"
+      },
+      {
+        "name": "Islam Issa",
+        "position": "FWD",
+        "age": 30,
+        "dob": "1996-02-01",
+        "caps": 6,
+        "goals": 1,
+        "club": "Ceramica Cleopatra",
+        "tier": "extended"
+      },
+      {
+        "name": "Aqtay Abdallah",
+        "position": "FWD",
+        "age": 23,
+        "dob": "2003-06-01",
+        "caps": 0,
         "goals": 0,
-        "club": "Modern Sport",
+        "club": "Al Ahly",
+        "tier": "extended"
+      },
+      {
+        "name": "Nasser Mansi",
+        "position": "FWD",
+        "age": 29,
+        "dob": "1997-11-16",
+        "caps": 0,
+        "goals": 0,
+        "club": "Zamalek",
         "tier": "extended"
       }
     ]
   },
   "irn": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Amir Ghalenoei",
     "players": [
@@ -11111,7 +10981,7 @@
       {
         "name": "Mehdi Ghayedi",
         "position": "FWD",
-        "age": 27,
+        "age": 28,
         "dob": "1998-12-05",
         "caps": 31,
         "goals": 10,
@@ -11131,7 +11001,7 @@
     ]
   },
   "nzl": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Darren Bazeley",
     "players": [
@@ -11591,7 +11461,7 @@
     ]
   },
   "cpv": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Bubista",
     "players": [
@@ -11948,7 +11818,7 @@
     ]
   },
   "sau": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Roberto Mancini",
     "players": [
@@ -12505,7 +12375,7 @@
     ]
   },
   "uzb": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Srecko Katanec",
     "players": [
@@ -13086,7 +12956,7 @@
     ]
   },
   "col": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Néstor Lorenzo",
     "players": [
@@ -13533,7 +13403,7 @@
         "dob": "1999-04-05",
         "caps": 0,
         "goals": 0,
-        "club": "Deportes Tolima",
+        "club": "Atlético Junior",
         "tier": "extended"
       },
       {
@@ -13669,7 +13539,7 @@
     ]
   },
   "hrv": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Zlatko Dalić",
     "players": [
@@ -14079,7 +13949,7 @@
     ]
   },
   "jor": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Hussein Ammouta",
     "players": [
@@ -14580,7 +14450,7 @@
     ]
   },
   "qat": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Luis García",
     "players": [
@@ -14647,7 +14517,7 @@
       {
         "name": "Tarek Salman",
         "position": "DEF",
-        "age": 28,
+        "age": 29,
         "dob": "1997-12-05",
         "caps": 94,
         "goals": 0,
@@ -15047,7 +14917,7 @@
     ]
   },
   "sui": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Murat Yakın",
     "players": [
@@ -15467,7 +15337,7 @@
     ]
   },
   "mar": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Walid Regragui",
     "players": [
@@ -16047,7 +15917,7 @@
     ]
   },
   "civ": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Emerse Faé",
     "players": [
@@ -16554,7 +16424,7 @@
     ]
   },
   "jpn": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Hajime Moriyasu",
     "players": [
@@ -17068,7 +16938,7 @@
     ]
   },
   "tun": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Faouzi Benzarti",
     "players": [
@@ -17552,7 +17422,7 @@
     ]
   },
   "bel": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Domenico Tedesco",
     "players": [
@@ -17602,7 +17472,7 @@
       {
         "name": "Timothy Castagne",
         "position": "DEF",
-        "age": 30,
+        "age": 31,
         "dob": "1995-12-05",
         "caps": 75,
         "goals": 2,
@@ -17972,7 +17842,7 @@
     ]
   },
   "gha": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Otto Addo",
     "players": [
@@ -18263,7 +18133,7 @@
     ]
   },
   "pan": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Thomas Christiansen",
     "players": [
@@ -18820,7 +18690,7 @@
     ]
   },
   "ury": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Marcelo Bielsa",
     "players": [
@@ -19403,7 +19273,7 @@
     ]
   },
   "sen": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Aliou Cissé",
     "players": [
@@ -19953,7 +19823,7 @@
     ]
   },
   "nor": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Ståle Solbakken",
     "players": [
@@ -20147,7 +20017,7 @@
       {
         "name": "Alexander Sørloth",
         "position": "FWD",
-        "age": 30,
+        "age": 31,
         "dob": "1995-12-05",
         "caps": 78,
         "goals": 26,
@@ -20323,7 +20193,7 @@
     ]
   },
   "dza": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Vladimir Petković",
     "players": [
@@ -20459,7 +20329,7 @@
         "tier": "core"
       },
       {
-        "name": "Nabil Bentaleb(vice captain)",
+        "name": "Nabil Bentaleb (vice-captain)",
         "position": "MID",
         "age": 32,
         "dob": "1994-11-24",
@@ -20905,7 +20775,7 @@
     ]
   },
   "aut": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "status": "preliminary",
     "manager": "Ralf Rangnick",
     "players": [
