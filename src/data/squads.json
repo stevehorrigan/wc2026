@@ -1,6 +1,6 @@
 {
   "eng": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Thomas Tuchel",
     "players": [
@@ -550,7 +550,7 @@
     ]
   },
   "bra": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Dorival Júnior",
     "players": [
@@ -1132,7 +1132,7 @@
     ]
   },
   "fra": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Didier Deschamps",
     "players": [
@@ -1592,7 +1592,7 @@
     ]
   },
   "arg": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Lionel Scaloni",
     "players": [
@@ -2177,7 +2177,7 @@
     ]
   },
   "esp": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Luis de la Fuente",
     "players": [
@@ -2737,7 +2737,7 @@
     ]
   },
   "deu": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Julian Nagelsmann",
     "players": [
@@ -3317,7 +3317,7 @@
     ]
   },
   "prt": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Roberto Martínez",
     "players": [
@@ -3767,7 +3767,7 @@
     ]
   },
   "nld": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Ronald Koeman",
     "players": [
@@ -4217,7 +4217,7 @@
     ]
   },
   "usa": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Mauricio Pochettino",
     "players": [
@@ -4229,18 +4229,16 @@
         "caps": 20,
         "goals": 0,
         "club": "New York City FC",
-        "number": 1,
         "tier": "core"
       },
       {
-        "name": "Diego Kochen",
+        "name": "Chris Brady",
         "position": "GK",
-        "age": 20,
-        "dob": "2006-03-19",
-        "caps": 4,
+        "age": 22,
+        "dob": "2004-03-03",
+        "caps": 2,
         "goals": 0,
-        "club": "Lyngby",
-        "number": 18,
+        "club": "Chicago Fire",
         "tier": "core"
       },
       {
@@ -4251,73 +4249,26 @@
         "caps": 2,
         "goals": 0,
         "club": "Nashville SC",
-        "number": 23,
         "tier": "core"
       },
       {
-        "name": "Antonee Robinson",
-        "position": "DEF",
-        "age": 29,
-        "dob": "1997-08-08",
-        "caps": 64,
-        "goals": 5,
-        "club": "Fulham",
-        "number": 5,
+        "name": "Andrew Thomas",
+        "position": "GK",
+        "age": 28,
+        "dob": "1998-09-01",
+        "caps": 0,
+        "goals": 0,
+        "club": "Seattle Sounders",
         "tier": "core"
       },
       {
-        "name": "Chris Richards",
+        "name": "James Sands",
         "position": "DEF",
         "age": 26,
-        "dob": "2000-03-28",
-        "caps": 45,
-        "goals": 4,
-        "club": "Crystal Palace",
-        "number": 3,
-        "tier": "core"
-      },
-      {
-        "name": "Mark McKenzie",
-        "position": "DEF",
-        "age": 27,
-        "dob": "1999-02-25",
-        "caps": 30,
+        "dob": "2000-07-06",
+        "caps": 14,
         "goals": 0,
-        "club": "Toulouse",
-        "number": 22,
-        "tier": "core"
-      },
-      {
-        "name": "Alex Freeman",
-        "position": "DEF",
-        "age": 22,
-        "dob": "2004-08-09",
-        "caps": 28,
-        "goals": 3,
-        "club": "Villarreal",
-        "number": 16,
-        "tier": "core"
-      },
-      {
-        "name": "Auston Trusty",
-        "position": "DEF",
-        "age": 28,
-        "dob": "1998-08-12",
-        "caps": 16,
-        "goals": 2,
-        "club": "Celtic",
-        "number": 6,
-        "tier": "core"
-      },
-      {
-        "name": "Bryan Reynolds",
-        "position": "DEF",
-        "age": 25,
-        "dob": "2001-06-28",
-        "caps": 8,
-        "goals": 1,
-        "club": "Rennes",
-        "number": 15,
+        "club": "New York City FC",
         "tier": "core"
       },
       {
@@ -4328,7 +4279,16 @@
         "caps": 4,
         "goals": 0,
         "club": "Philadelphia Union",
-        "number": 12,
+        "tier": "core"
+      },
+      {
+        "name": "Nathan Harriel",
+        "position": "DEF",
+        "age": 25,
+        "dob": "2001-04-23",
+        "caps": 3,
+        "goals": 0,
+        "club": "Philadelphia Union",
         "tier": "core"
       },
       {
@@ -4339,73 +4299,66 @@
         "caps": 1,
         "goals": 0,
         "club": "Nashville SC",
-        "number": 2,
         "tier": "core"
       },
       {
-        "name": "Weston McKennie",
-        "position": "MID",
-        "age": 28,
-        "dob": "1998-08-28",
-        "caps": 73,
-        "goals": 13,
-        "club": "Juventus",
-        "number": 8,
+        "name": "Mauricio Cuevas",
+        "position": "DEF",
+        "age": 23,
+        "dob": "2003-02-10",
+        "caps": 0,
+        "goals": 0,
+        "club": "Santos Laguna",
         "tier": "core"
       },
       {
-        "name": "Tyler Adams (captain)",
-        "position": "MID",
-        "age": 27,
-        "dob": "1999-02-14",
-        "caps": 64,
-        "goals": 2,
-        "club": "Bournemouth",
-        "number": 4,
+        "name": "Stuart Hawkins",
+        "position": "DEF",
+        "age": 20,
+        "dob": "2006-09-18",
+        "caps": 0,
+        "goals": 0,
+        "club": "Seattle Sounders",
         "tier": "core"
       },
       {
-        "name": "Malik Tillman",
-        "position": "MID",
-        "age": 24,
-        "dob": "2002-05-28",
-        "caps": 41,
-        "goals": 7,
-        "club": "Bayer Leverkusen",
-        "number": 17,
+        "name": "Anthony Markanich",
+        "position": "DEF",
+        "age": 26,
+        "dob": "1999-12-26",
+        "caps": 0,
+        "goals": 0,
+        "club": "Minnesota United",
         "tier": "core"
       },
       {
-        "name": "Sebastian Berhalter",
-        "position": "MID",
-        "age": 25,
-        "dob": "2001-05-10",
-        "caps": 24,
-        "goals": 4,
-        "club": "Middlesbrough",
-        "number": 14,
+        "name": "Nolan Norris",
+        "position": "DEF",
+        "age": 21,
+        "dob": "2005-02-17",
+        "caps": 0,
+        "goals": 0,
+        "club": "FC Dallas",
         "tier": "core"
       },
       {
-        "name": "Jack McGlynn",
+        "name": "Reid Roberts",
+        "position": "DEF",
+        "age": 22,
+        "dob": "2003-12-09",
+        "caps": 0,
+        "goals": 0,
+        "club": "San Jose Earthquakes",
+        "tier": "core"
+      },
+      {
+        "name": "Paxten Aaronson",
         "position": "MID",
         "age": 23,
-        "dob": "2003-07-07",
-        "caps": 13,
-        "goals": 2,
-        "club": "Stoke City",
-        "number": 7,
-        "tier": "core"
-      },
-      {
-        "name": "Mathis Albert",
-        "position": "MID",
-        "age": 17,
-        "dob": "2009-05-21",
-        "caps": 5,
-        "goals": 1,
-        "club": "Borussia Dortmund",
-        "number": 21,
+        "dob": "2003-08-26",
+        "caps": 4,
+        "goals": 0,
+        "club": "Colorado Rapids",
         "tier": "core"
       },
       {
@@ -4416,40 +4369,76 @@
         "caps": 4,
         "goals": 0,
         "club": "New York Red Bulls",
-        "number": 13,
         "tier": "core"
       },
       {
-        "name": "Santiago Castañeda",
+        "name": "Snyder Brunell",
         "position": "MID",
-        "age": 22,
-        "dob": "2004-11-13",
-        "caps": 1,
+        "age": 19,
+        "dob": "2007-03-27",
+        "caps": 0,
         "goals": 0,
-        "club": "SC Paderborn",
-        "number": 23,
+        "club": "Seattle Sounders",
         "tier": "core"
       },
       {
-        "name": "Christian Pulisic",
-        "position": "FWD",
-        "age": 28,
-        "dob": "1998-09-18",
-        "caps": 92,
-        "goals": 36,
-        "club": "AC Milan",
-        "number": 10,
+        "name": "Matthew Corcoran",
+        "position": "MID",
+        "age": 20,
+        "dob": "2006-02-17",
+        "caps": 0,
+        "goals": 0,
+        "club": "Nashville SC",
         "tier": "core"
       },
       {
-        "name": "Folarin Balogun",
+        "name": "Taha Habroune",
+        "position": "MID",
+        "age": 20,
+        "dob": "2006-02-05",
+        "caps": 0,
+        "goals": 0,
+        "club": "Columbus Crew",
+        "tier": "core"
+      },
+      {
+        "name": "Beau Leroux",
+        "position": "MID",
+        "age": 23,
+        "dob": "2003-08-31",
+        "caps": 0,
+        "goals": 0,
+        "club": "San Jose Earthquakes",
+        "tier": "core"
+      },
+      {
+        "name": "Niko Tsakiris",
+        "position": "MID",
+        "age": 21,
+        "dob": "2005-06-19",
+        "caps": 0,
+        "goals": 0,
+        "club": "San Jose Earthquakes",
+        "tier": "core"
+      },
+      {
+        "name": "Owen Wolff",
+        "position": "MID",
+        "age": 21,
+        "dob": "2004-12-30",
+        "caps": 0,
+        "goals": 0,
+        "club": "Sporting Kansas City",
+        "tier": "core"
+      },
+      {
+        "name": "Cade Cowell",
         "position": "FWD",
-        "age": 25,
-        "dob": "2001-07-03",
-        "caps": 33,
-        "goals": 13,
-        "club": "Monaco",
-        "number": 20,
+        "age": 23,
+        "dob": "2003-10-14",
+        "caps": 11,
+        "goals": 1,
+        "club": "New York Red Bulls",
         "tier": "core"
       },
       {
@@ -4460,18 +4449,6 @@
         "caps": 6,
         "goals": 5,
         "club": "New York Red Bulls",
-        "number": 9,
-        "tier": "core"
-      },
-      {
-        "name": "Cavan Sullivan",
-        "position": "FWD",
-        "age": 17,
-        "dob": "2009-09-28",
-        "caps": 4,
-        "goals": 1,
-        "club": "Philadelphia Union",
-        "number": 11,
         "tier": "core"
       },
       {
@@ -4485,6 +4462,26 @@
         "tier": "core"
       },
       {
+        "name": "Cavan Sullivan",
+        "position": "FWD",
+        "age": 17,
+        "dob": "2009-09-28",
+        "caps": 4,
+        "goals": 1,
+        "club": "Philadelphia Union",
+        "tier": "core"
+      },
+      {
+        "name": "Milan Iloski",
+        "position": "FWD",
+        "age": 27,
+        "dob": "1999-06-29",
+        "caps": 0,
+        "goals": 0,
+        "club": "Philadelphia Union",
+        "tier": "core"
+      },
+      {
         "name": "Matt Turner",
         "position": "GK",
         "age": 32,
@@ -4495,6 +4492,16 @@
         "tier": "extended"
       },
       {
+        "name": "Diego Kochen",
+        "position": "GK",
+        "age": 20,
+        "dob": "2006-03-19",
+        "caps": 4,
+        "goals": 0,
+        "club": "Lyngby",
+        "tier": "extended"
+      },
+      {
         "name": "Patrick Schulte",
         "position": "GK",
         "age": 25,
@@ -4502,16 +4509,6 @@
         "caps": 3,
         "goals": 0,
         "club": "Columbus Crew",
-        "tier": "extended"
-      },
-      {
-        "name": "Chris Brady",
-        "position": "GK",
-        "age": 22,
-        "dob": "2004-03-03",
-        "caps": 2,
-        "goals": 0,
-        "club": "Chicago Fire",
         "tier": "extended"
       },
       {
@@ -4535,6 +4532,16 @@
         "tier": "extended"
       },
       {
+        "name": "Antonee Robinson",
+        "position": "DEF",
+        "age": 29,
+        "dob": "1997-08-08",
+        "caps": 64,
+        "goals": 5,
+        "club": "Fulham",
+        "tier": "extended"
+      },
+      {
         "name": "Sergiño Dest",
         "position": "DEF",
         "age": 26,
@@ -4545,6 +4552,16 @@
         "tier": "extended"
       },
       {
+        "name": "Chris Richards",
+        "position": "DEF",
+        "age": 26,
+        "dob": "2000-03-28",
+        "caps": 45,
+        "goals": 4,
+        "club": "Crystal Palace",
+        "tier": "extended"
+      },
+      {
         "name": "Miles Robinson",
         "position": "DEF",
         "age": 29,
@@ -4552,6 +4569,26 @@
         "caps": 42,
         "goals": 3,
         "club": "FC Cincinnati",
+        "tier": "extended"
+      },
+      {
+        "name": "Mark McKenzie",
+        "position": "DEF",
+        "age": 27,
+        "dob": "1999-02-25",
+        "caps": 30,
+        "goals": 0,
+        "club": "Toulouse",
+        "tier": "extended"
+      },
+      {
+        "name": "Alex Freeman",
+        "position": "DEF",
+        "age": 22,
+        "dob": "2004-08-09",
+        "caps": 28,
+        "goals": 3,
+        "club": "Villarreal",
         "tier": "extended"
       },
       {
@@ -4572,6 +4609,26 @@
         "caps": 21,
         "goals": 1,
         "club": "Middlesbrough",
+        "tier": "extended"
+      },
+      {
+        "name": "Auston Trusty",
+        "position": "DEF",
+        "age": 28,
+        "dob": "1998-08-12",
+        "caps": 16,
+        "goals": 2,
+        "club": "Celtic",
+        "tier": "extended"
+      },
+      {
+        "name": "Bryan Reynolds",
+        "position": "DEF",
+        "age": 25,
+        "dob": "2001-06-28",
+        "caps": 8,
+        "goals": 1,
+        "club": "Rennes",
         "tier": "extended"
       },
       {
@@ -4605,6 +4662,26 @@
         "tier": "extended"
       },
       {
+        "name": "Weston McKennie",
+        "position": "MID",
+        "age": 28,
+        "dob": "1998-08-28",
+        "caps": 73,
+        "goals": 13,
+        "club": "Juventus",
+        "tier": "extended"
+      },
+      {
+        "name": "Tyler Adams (captain)",
+        "position": "MID",
+        "age": 27,
+        "dob": "1999-02-14",
+        "caps": 64,
+        "goals": 2,
+        "club": "Bournemouth",
+        "tier": "extended"
+      },
+      {
         "name": "Yunus Musah",
         "position": "MID",
         "age": 24,
@@ -4632,6 +4709,26 @@
         "caps": 47,
         "goals": 0,
         "club": "Seattle Sounders",
+        "tier": "extended"
+      },
+      {
+        "name": "Malik Tillman",
+        "position": "MID",
+        "age": 24,
+        "dob": "2002-05-28",
+        "caps": 41,
+        "goals": 7,
+        "club": "Bayer Leverkusen",
+        "tier": "extended"
+      },
+      {
+        "name": "Sebastian Berhalter",
+        "position": "MID",
+        "age": 25,
+        "dob": "2001-05-10",
+        "caps": 24,
+        "goals": 4,
+        "club": "Middlesbrough",
         "tier": "extended"
       },
       {
@@ -4665,109 +4762,19 @@
         "tier": "extended"
       },
       {
-        "name": "Brooklyn Raines",
+        "name": "Jack McGlynn",
         "position": "MID",
-        "age": 21,
-        "dob": "2005-03-11",
-        "caps": 4,
-        "goals": 0,
-        "club": "New England Revolution",
-        "tier": "extended"
-      },
-      {
-        "name": "Zavier Gozo",
-        "position": "MID",
-        "age": 19,
-        "dob": "2007-03-22",
-        "caps": 1,
-        "goals": 0,
-        "club": "Crystal Palace",
-        "tier": "extended"
-      },
-      {
-        "name": "Brenden Aaronson",
-        "position": "FWD",
-        "age": 26,
-        "dob": "2000-10-22",
-        "caps": 59,
-        "goals": 9,
-        "club": "Leeds United",
-        "tier": "extended"
-      },
-      {
-        "name": "Timothy Weah",
-        "position": "FWD",
-        "age": 26,
-        "dob": "2000-02-22",
-        "caps": 53,
-        "goals": 7,
-        "club": "Marseille",
-        "tier": "extended"
-      },
-      {
-        "name": "Ricardo Pepi",
-        "position": "FWD",
         "age": 23,
-        "dob": "2003-01-09",
-        "caps": 42,
-        "goals": 13,
-        "club": "PSV Eindhoven",
-        "tier": "extended"
-      },
-      {
-        "name": "Haji Wright",
-        "position": "FWD",
-        "age": 28,
-        "dob": "1998-03-27",
-        "caps": 22,
-        "goals": 7,
-        "club": "Coventry City",
-        "tier": "extended"
-      },
-      {
-        "name": "Alejandro Zendejas",
-        "position": "FWD",
-        "age": 28,
-        "dob": "1998-02-07",
-        "caps": 15,
+        "dob": "2003-07-07",
+        "caps": 13,
         "goals": 2,
-        "club": "América",
-        "tier": "extended"
-      },
-      {
-        "name": "Patrick Agyemang",
-        "position": "FWD",
-        "age": 26,
-        "dob": "2000-11-07",
-        "caps": 14,
-        "goals": 6,
-        "club": "Derby County",
-        "tier": "extended"
-      },
-      {
-        "name": "Damion Downs",
-        "position": "FWD",
-        "age": 22,
-        "dob": "2004-07-06",
-        "caps": 7,
-        "goals": 0,
-        "club": "St. Louis City SC",
-        "tier": "extended"
-      },
-      {
-        "name": "Cole Campbell",
-        "position": "FWD",
-        "age": 20,
-        "dob": "2006-02-20",
-        "caps": 1,
-        "goals": 0,
-        "club": "SV Elversberg",
+        "club": "Stoke City",
         "tier": "extended"
       }
     ]
   },
   "mex": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Javier Aguirre",
     "players": [
@@ -5347,7 +5354,7 @@
     ]
   },
   "sco": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Steve Clarke",
     "players": [
@@ -5847,7 +5854,7 @@
     ]
   },
   "hti": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Marc Collat",
     "players": [
@@ -6267,7 +6274,7 @@
     ]
   },
   "pry": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Alfaro Moreno",
     "players": [
@@ -6850,7 +6857,7 @@
     ]
   },
   "aus": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Tony Popovic",
     "players": [
@@ -7430,7 +7437,7 @@
     ]
   },
   "cuw": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Dick Advocaat",
     "players": [
@@ -7767,7 +7774,7 @@
     ]
   },
   "ecu": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Sebastián Beccacece",
     "players": [
@@ -8290,7 +8297,7 @@
     ]
   },
   "rsa": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Hugo Broos",
     "players": [
@@ -8873,7 +8880,7 @@
     ]
   },
   "kor": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Hong Myung-bo",
     "players": [
@@ -9386,7 +9393,7 @@
     ]
   },
   "can": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Jesse Marsch",
     "players": [
@@ -9966,7 +9973,7 @@
     ]
   },
   "egy": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Hossam Hassan",
     "players": [
@@ -10417,7 +10424,7 @@
     ]
   },
   "irn": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Amir Ghalenoei",
     "players": [
@@ -11001,7 +11008,7 @@
     ]
   },
   "nzl": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Darren Bazeley",
     "players": [
@@ -11195,7 +11202,7 @@
       {
         "name": "Chris Wood (captain)",
         "position": "FWD",
-        "age": 34,
+        "age": 35,
         "dob": "1991-12-07",
         "caps": 97,
         "goals": 47,
@@ -11461,7 +11468,7 @@
     ]
   },
   "cpv": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Bubista",
     "players": [
@@ -11818,7 +11825,7 @@
     ]
   },
   "sau": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Roberto Mancini",
     "players": [
@@ -12375,7 +12382,7 @@
     ]
   },
   "uzb": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Srecko Katanec",
     "players": [
@@ -12956,7 +12963,7 @@
     ]
   },
   "col": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Néstor Lorenzo",
     "players": [
@@ -13539,7 +13546,7 @@
     ]
   },
   "hrv": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Zlatko Dalić",
     "players": [
@@ -13949,7 +13956,7 @@
     ]
   },
   "jor": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Hussein Ammouta",
     "players": [
@@ -14450,7 +14457,7 @@
     ]
   },
   "qat": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Luis García",
     "players": [
@@ -14917,7 +14924,7 @@
     ]
   },
   "sui": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Murat Yakın",
     "players": [
@@ -15010,7 +15017,7 @@
       {
         "name": "Isaac Schmidt",
         "position": "DEF",
-        "age": 26,
+        "age": 27,
         "dob": "1999-12-07",
         "caps": 7,
         "goals": 0,
@@ -15337,7 +15344,7 @@
     ]
   },
   "mar": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Walid Regragui",
     "players": [
@@ -15645,16 +15652,6 @@
         "tier": "extended"
       },
       {
-        "name": "Salaheddine Chihab",
-        "position": "GK",
-        "age": 33,
-        "dob": "1993-02-23",
-        "caps": 1,
-        "goals": 0,
-        "club": "MAS Fès",
-        "tier": "extended"
-      },
-      {
         "name": "El Mehdi Al Harrar",
         "position": "GK",
         "age": 26,
@@ -15682,16 +15679,6 @@
         "caps": 0,
         "goals": 0,
         "club": "Marseille B",
-        "tier": "extended"
-      },
-      {
-        "name": "Rachid Ghanimi",
-        "position": "GK",
-        "age": 25,
-        "dob": "2001-04-25",
-        "caps": 0,
-        "goals": 0,
-        "club": "Wydad Casablanca",
         "tier": "extended"
       },
       {
@@ -15745,16 +15732,6 @@
         "tier": "extended"
       },
       {
-        "name": "Hamza El Moussaoui",
-        "position": "DEF",
-        "age": 33,
-        "dob": "1993-04-07",
-        "caps": 12,
-        "goals": 1,
-        "club": "RS Berkane",
-        "tier": "extended"
-      },
-      {
         "name": "Mohamed Chibi",
         "position": "DEF",
         "age": 33,
@@ -15792,56 +15769,6 @@
         "caps": 6,
         "goals": 0,
         "club": "Hamburger SV",
-        "tier": "extended"
-      },
-      {
-        "name": "Mohamed Boulacsoute",
-        "position": "DEF",
-        "age": 28,
-        "dob": "1998-09-23",
-        "caps": 6,
-        "goals": 0,
-        "club": "Raja Casablanca",
-        "tier": "extended"
-      },
-      {
-        "name": "Anas Bach",
-        "position": "DEF",
-        "age": 28,
-        "dob": "1998-02-10",
-        "caps": 5,
-        "goals": 0,
-        "club": "AS FAR",
-        "tier": "extended"
-      },
-      {
-        "name": "Mahmoud Bentayg",
-        "position": "DEF",
-        "age": 27,
-        "dob": "1999-10-30",
-        "caps": 4,
-        "goals": 0,
-        "club": "Zamalek",
-        "tier": "extended"
-      },
-      {
-        "name": "Marouane Louadni",
-        "position": "DEF",
-        "age": 31,
-        "dob": "1994-12-21",
-        "caps": 4,
-        "goals": 0,
-        "club": "AS FAR",
-        "tier": "extended"
-      },
-      {
-        "name": "Mohamed Moufid",
-        "position": "DEF",
-        "age": 26,
-        "dob": "2000-01-12",
-        "caps": 3,
-        "goals": 0,
-        "club": "Wydad Casablanca",
         "tier": "extended"
       },
       {
@@ -15895,16 +15822,6 @@
         "tier": "extended"
       },
       {
-        "name": "Walid El Karti",
-        "position": "MID",
-        "age": 32,
-        "dob": "1994-07-23",
-        "caps": 25,
-        "goals": 3,
-        "club": "Pyramids",
-        "tier": "extended"
-      },
-      {
         "name": "Imrân Louza",
         "position": "MID",
         "age": 27,
@@ -15913,11 +15830,101 @@
         "goals": 2,
         "club": "Panathinaikos",
         "tier": "extended"
+      },
+      {
+        "name": "Chemsdine Talbi",
+        "position": "MID",
+        "age": 21,
+        "dob": "2005-05-09",
+        "caps": 10,
+        "goals": 0,
+        "club": "Sunderland",
+        "tier": "extended"
+      },
+      {
+        "name": "Mohamed Rabie Hrimat",
+        "position": "MID",
+        "age": 32,
+        "dob": "1994-08-17",
+        "caps": 8,
+        "goals": 0,
+        "club": "Al-Shamal",
+        "tier": "extended"
+      },
+      {
+        "name": "Soufiane El-Faouzi",
+        "position": "MID",
+        "age": 24,
+        "dob": "2002-07-13",
+        "caps": 1,
+        "goals": 0,
+        "club": "Schalke 04",
+        "tier": "extended"
+      },
+      {
+        "name": "Rayane Bounida",
+        "position": "MID",
+        "age": 20,
+        "dob": "2006-03-03",
+        "caps": 1,
+        "goals": 0,
+        "club": "Ajax",
+        "tier": "extended"
+      },
+      {
+        "name": "Ayoub El Kaabi",
+        "position": "FWD",
+        "age": 33,
+        "dob": "1993-06-25",
+        "caps": 72,
+        "goals": 35,
+        "club": "Olympiacos",
+        "tier": "extended"
+      },
+      {
+        "name": "Soufiane Rahimi",
+        "position": "FWD",
+        "age": 30,
+        "dob": "1996-06-02",
+        "caps": 46,
+        "goals": 15,
+        "club": "Al Ain",
+        "tier": "extended"
+      },
+      {
+        "name": "Eliesse Ben Seghir",
+        "position": "FWD",
+        "age": 21,
+        "dob": "2005-02-16",
+        "caps": 20,
+        "goals": 3,
+        "club": "Bayer Leverkusen",
+        "tier": "extended"
+      },
+      {
+        "name": "Amine Adli",
+        "position": "FWD",
+        "age": 26,
+        "dob": "2000-05-10",
+        "caps": 17,
+        "goals": 1,
+        "club": "Bournemouth",
+        "tier": "extended"
+      },
+      {
+        "name": "Ilias Akhomach",
+        "position": "FWD",
+        "age": 22,
+        "dob": "2004-04-16",
+        "caps": 14,
+        "goals": 0,
+        "club": "Villarreal",
+        "tier": "extended"
       }
     ]
   },
   "civ": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Emerse Faé",
     "players": [
@@ -16424,7 +16431,7 @@
     ]
   },
   "jpn": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Hajime Moriyasu",
     "players": [
@@ -16938,7 +16945,7 @@
     ]
   },
   "tun": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Faouzi Benzarti",
     "players": [
@@ -17422,7 +17429,7 @@
     ]
   },
   "bel": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Domenico Tedesco",
     "players": [
@@ -17842,7 +17849,7 @@
     ]
   },
   "gha": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Otto Addo",
     "players": [
@@ -18133,10 +18140,20 @@
     ]
   },
   "pan": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Thomas Christiansen",
     "players": [
+      {
+        "name": "Eddie Roberts",
+        "position": "GK",
+        "age": 32,
+        "dob": "1994-05-01",
+        "caps": 4,
+        "goals": 0,
+        "club": "Estudiantes de Mérida",
+        "tier": "core"
+      },
       {
         "name": "Marcos De León",
         "position": "GK",
@@ -18158,6 +18175,16 @@
         "tier": "core"
       },
       {
+        "name": "Carlos Harvey",
+        "position": "DEF",
+        "age": 26,
+        "dob": "2000-02-03",
+        "caps": 34,
+        "goals": 3,
+        "club": "Minnesota United",
+        "tier": "core"
+      },
+      {
         "name": "Iván Anderson",
         "position": "DEF",
         "age": 29,
@@ -18168,6 +18195,36 @@
         "tier": "core"
       },
       {
+        "name": "Érick Díaz",
+        "position": "DEF",
+        "age": 20,
+        "dob": "2006-03-04",
+        "caps": 2,
+        "goals": 0,
+        "club": "Los Angeles 2",
+        "tier": "core"
+      },
+      {
+        "name": "Ariel Arroyo",
+        "position": "DEF",
+        "age": 21,
+        "dob": "2005-01-23",
+        "caps": 1,
+        "goals": 0,
+        "club": "Auda",
+        "tier": "core"
+      },
+      {
+        "name": "Aimar Sánchez",
+        "position": "DEF",
+        "age": 21,
+        "dob": "2005-08-27",
+        "caps": 1,
+        "goals": 0,
+        "club": "New York Red Bulls II",
+        "tier": "core"
+      },
+      {
         "name": "Kevin Bernal",
         "position": "DEF",
         "age": 21,
@@ -18175,6 +18232,86 @@
         "caps": 0,
         "goals": 0,
         "club": "Tauro",
+        "tier": "core"
+      },
+      {
+        "name": "Julio Rodríguez",
+        "position": "DEF",
+        "age": 21,
+        "dob": "2005-03-09",
+        "caps": 0,
+        "goals": 0,
+        "club": "Plaza Amador",
+        "tier": "core"
+      },
+      {
+        "name": "Jimar Sánchez",
+        "position": "DEF",
+        "age": 23,
+        "dob": "2003-11-29",
+        "caps": 0,
+        "goals": 0,
+        "club": "Plaza Amador",
+        "tier": "core"
+      },
+      {
+        "name": "Kairo Walters",
+        "position": "DEF",
+        "age": 21,
+        "dob": "2005-04-30",
+        "caps": 0,
+        "goals": 0,
+        "club": "Plaza Amador",
+        "tier": "core"
+      },
+      {
+        "name": "Víctor Griffith",
+        "position": "MID",
+        "age": 25,
+        "dob": "2000-12-12",
+        "caps": 22,
+        "goals": 1,
+        "club": "Emelec",
+        "tier": "core"
+      },
+      {
+        "name": "Irving Gudiño",
+        "position": "MID",
+        "age": 26,
+        "dob": "2000-11-15",
+        "caps": 6,
+        "goals": 0,
+        "club": "Caracas",
+        "tier": "core"
+      },
+      {
+        "name": "Rafael Mosquera",
+        "position": "MID",
+        "age": 21,
+        "dob": "2005-05-24",
+        "caps": 3,
+        "goals": 0,
+        "club": "New York Red Bulls",
+        "tier": "core"
+      },
+      {
+        "name": "Everardo Rose",
+        "position": "MID",
+        "age": 27,
+        "dob": "1999-07-23",
+        "caps": 1,
+        "goals": 0,
+        "club": "Plaza Amador",
+        "tier": "core"
+      },
+      {
+        "name": "Rubén Collymore",
+        "position": "MID",
+        "age": 20,
+        "dob": "2006-11-11",
+        "caps": 0,
+        "goals": 0,
+        "club": "Árabe Unido",
         "tier": "core"
       },
       {
@@ -18198,6 +18335,16 @@
         "tier": "core"
       },
       {
+        "name": "Ovidio López",
+        "position": "MID",
+        "age": 24,
+        "dob": "2002-03-06",
+        "caps": 0,
+        "goals": 0,
+        "club": "Portuguesa",
+        "tier": "core"
+      },
+      {
         "name": "Carlos Hernández",
         "position": "FWD",
         "age": 21,
@@ -18208,13 +18355,13 @@
         "tier": "core"
       },
       {
-        "name": "Mikel Prado",
+        "name": "Héctor Ríos",
         "position": "FWD",
-        "age": 18,
-        "dob": "2008-02-08",
+        "age": 20,
+        "dob": "2006-01-06",
         "caps": 0,
         "goals": 0,
-        "club": "Tauro",
+        "club": "Plaza Amador",
         "tier": "core"
       },
       {
@@ -18245,16 +18392,6 @@
         "caps": 5,
         "goals": 0,
         "club": "Marathón",
-        "tier": "extended"
-      },
-      {
-        "name": "Eddie Roberts",
-        "position": "GK",
-        "age": 32,
-        "dob": "1994-05-01",
-        "caps": 4,
-        "goals": 0,
-        "club": "Estudiantes de Mérida",
         "tier": "extended"
       },
       {
@@ -18488,26 +18625,6 @@
         "tier": "extended"
       },
       {
-        "name": "Ariel Arroyo",
-        "position": "DEF",
-        "age": 21,
-        "dob": "2005-01-23",
-        "caps": 1,
-        "goals": 0,
-        "club": "Auda",
-        "tier": "extended"
-      },
-      {
-        "name": "Aimar Sánchez",
-        "position": "DEF",
-        "age": 21,
-        "dob": "2005-08-27",
-        "caps": 1,
-        "goals": 0,
-        "club": "New York Red Bulls II",
-        "tier": "extended"
-      },
-      {
         "name": "Juan Hall",
         "position": "DEF",
         "age": 20,
@@ -18568,129 +18685,19 @@
         "tier": "extended"
       },
       {
-        "name": "Carlos Harvey",
-        "position": "MID",
-        "age": 26,
-        "dob": "2000-02-03",
-        "caps": 34,
-        "goals": 3,
-        "club": "Minnesota United",
-        "tier": "extended"
-      },
-      {
-        "name": "Víctor Griffith",
-        "position": "MID",
-        "age": 25,
-        "dob": "2000-12-12",
-        "caps": 22,
-        "goals": 1,
-        "club": "Emelec",
-        "tier": "extended"
-      },
-      {
         "name": "Jovani Welch",
         "position": "MID",
-        "age": 26,
+        "age": 27,
         "dob": "1999-12-07",
         "caps": 21,
         "goals": 1,
         "club": "The Strongest",
         "tier": "extended"
-      },
-      {
-        "name": "José Murillo",
-        "position": "MID",
-        "age": 31,
-        "dob": "1995-02-24",
-        "caps": 19,
-        "goals": 1,
-        "club": "Plaza Amador",
-        "tier": "extended"
-      },
-      {
-        "name": "Kahiser Lenis",
-        "position": "MID",
-        "age": 26,
-        "dob": "2000-07-23",
-        "caps": 12,
-        "goals": 2,
-        "club": "Atlético Goianiense",
-        "tier": "extended"
-      },
-      {
-        "name": "Ricardo Phillips",
-        "position": "MID",
-        "age": 25,
-        "dob": "2001-05-06",
-        "caps": 10,
-        "goals": 0,
-        "club": "Plaza Amador",
-        "tier": "extended"
-      },
-      {
-        "name": "Giovany Herbert",
-        "position": "MID",
-        "age": 21,
-        "dob": "2005-03-12",
-        "caps": 6,
-        "goals": 1,
-        "club": "Kryvbas Kryvyi Rih",
-        "tier": "extended"
-      },
-      {
-        "name": "Daivis Murillo",
-        "position": "MID",
-        "age": 20,
-        "dob": "2005-12-11",
-        "caps": 3,
-        "goals": 0,
-        "club": "Plaza Amador",
-        "tier": "extended"
-      },
-      {
-        "name": "Rafael Mosquera",
-        "position": "MID",
-        "age": 21,
-        "dob": "2005-05-24",
-        "caps": 3,
-        "goals": 0,
-        "club": "New York Red Bulls",
-        "tier": "extended"
-      },
-      {
-        "name": "Ángel Caicedo",
-        "position": "MID",
-        "age": 27,
-        "dob": "1999-08-19",
-        "caps": 2,
-        "goals": 0,
-        "club": "Fuerte San Francisco",
-        "tier": "extended"
-      },
-      {
-        "name": "Abdul Knight",
-        "position": "MID",
-        "age": 24,
-        "dob": "2002-01-17",
-        "caps": 2,
-        "goals": 0,
-        "club": "Plaza Amador",
-        "tier": "extended"
-      },
-      {
-        "name": "Héctor Hurtado",
-        "position": "MID",
-        "age": 27,
-        "dob": "1998-12-23",
-        "caps": 1,
-        "goals": 0,
-        "club": "Sporting San Miguelito",
-        "tier": "extended"
       }
     ]
   },
   "ury": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Marcelo Bielsa",
     "players": [
@@ -19273,7 +19280,7 @@
     ]
   },
   "sen": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Aliou Cissé",
     "players": [
@@ -19783,7 +19790,7 @@
       {
         "name": "Assane Diao",
         "position": "FWD",
-        "age": 20,
+        "age": 21,
         "dob": "2005-12-07",
         "caps": 9,
         "goals": 0,
@@ -19823,7 +19830,7 @@
     ]
   },
   "nor": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Ståle Solbakken",
     "players": [
@@ -20193,7 +20200,7 @@
     ]
   },
   "dza": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Vladimir Petković",
     "players": [
@@ -20705,7 +20712,7 @@
     ]
   },
   "aut": {
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "status": "preliminary",
     "manager": "Ralf Rangnick",
     "players": [
