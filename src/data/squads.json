@@ -1,6 +1,6 @@
 {
   "eng": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Thomas Tuchel",
     "players": [
@@ -550,7 +550,7 @@
     ]
   },
   "bra": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Dorival Júnior",
     "players": [
@@ -579,7 +579,7 @@
       {
         "name": "Lucas Perri",
         "position": "GK",
-        "age": 28,
+        "age": 29,
         "dob": "1997-12-10",
         "caps": 1,
         "goals": 0,
@@ -1132,7 +1132,7 @@
     ]
   },
   "fra": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Didier Deschamps",
     "players": [
@@ -1592,7 +1592,7 @@
     ]
   },
   "arg": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Lionel Scaloni",
     "players": [
@@ -2177,7 +2177,7 @@
     ]
   },
   "esp": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Luis de la Fuente",
     "players": [
@@ -2737,7 +2737,7 @@
     ]
   },
   "deu": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Julian Nagelsmann",
     "players": [
@@ -3317,7 +3317,7 @@
     ]
   },
   "prt": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Roberto Martínez",
     "players": [
@@ -3767,7 +3767,7 @@
     ]
   },
   "nld": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Ronald Koeman",
     "players": [
@@ -4067,7 +4067,7 @@
       {
         "name": "Jeremie Frimpong",
         "position": "DEF",
-        "age": 25,
+        "age": 26,
         "dob": "2000-12-10",
         "caps": 15,
         "goals": 1,
@@ -4217,7 +4217,7 @@
     ]
   },
   "usa": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Mauricio Pochettino",
     "players": [
@@ -4774,7 +4774,7 @@
     ]
   },
   "mex": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Javier Aguirre",
     "players": [
@@ -5144,7 +5144,7 @@
       {
         "name": "Jorge Sánchez",
         "position": "DEF",
-        "age": 28,
+        "age": 29,
         "dob": "1997-12-10",
         "caps": 65,
         "goals": 3,
@@ -5354,7 +5354,7 @@
     ]
   },
   "sco": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Steve Clarke",
     "players": [
@@ -5854,7 +5854,7 @@
     ]
   },
   "hti": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Marc Collat",
     "players": [
@@ -6274,7 +6274,7 @@
     ]
   },
   "pry": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Alfaro Moreno",
     "players": [
@@ -6487,7 +6487,7 @@
         "tier": "core"
       },
       {
-        "name": "Maurício Magalhães",
+        "name": "Maurício",
         "position": "MID",
         "age": 25,
         "dob": "2001-06-22",
@@ -6857,7 +6857,7 @@
     ]
   },
   "aus": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Tony Popovic",
     "players": [
@@ -7437,7 +7437,7 @@
     ]
   },
   "cuw": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Dick Advocaat",
     "players": [
@@ -7774,7 +7774,7 @@
     ]
   },
   "ecu": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Sebastián Beccacece",
     "players": [
@@ -8197,7 +8197,7 @@
       {
         "name": "Ederson Castillo",
         "position": "MID",
-        "age": 17,
+        "age": 18,
         "dob": "2008-12-10",
         "caps": 0,
         "goals": 0,
@@ -8297,7 +8297,7 @@
     ]
   },
   "rsa": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Hugo Broos",
     "players": [
@@ -8880,7 +8880,7 @@
     ]
   },
   "kor": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Hong Myung-bo",
     "players": [
@@ -9393,7 +9393,7 @@
     ]
   },
   "can": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Jesse Marsch",
     "players": [
@@ -9973,7 +9973,7 @@
     ]
   },
   "egy": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Hossam Hassan",
     "players": [
@@ -10424,7 +10424,7 @@
     ]
   },
   "irn": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Amir Ghalenoei",
     "players": [
@@ -11008,7 +11008,7 @@
     ]
   },
   "nzl": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Darren Bazeley",
     "players": [
@@ -11191,7 +11191,7 @@
       {
         "name": "Owen Parker-Price",
         "position": "MID",
-        "age": 27,
+        "age": 28,
         "dob": "1998-12-10",
         "caps": 7,
         "goals": 1,
@@ -11468,7 +11468,7 @@
     ]
   },
   "cpv": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Bubista",
     "players": [
@@ -11825,7 +11825,7 @@
     ]
   },
   "sau": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Roberto Mancini",
     "players": [
@@ -11942,7 +11942,7 @@
       {
         "name": "Abdulmalik Al-Oyayari",
         "position": "DEF",
-        "age": 22,
+        "age": 23,
         "dob": "2003-12-10",
         "caps": 1,
         "goals": 0,
@@ -12382,7 +12382,7 @@
     ]
   },
   "uzb": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Srecko Katanec",
     "players": [
@@ -12963,7 +12963,7 @@
     ]
   },
   "col": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Néstor Lorenzo",
     "players": [
@@ -13546,7 +13546,7 @@
     ]
   },
   "hrv": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Zlatko Dalić",
     "players": [
@@ -13956,7 +13956,7 @@
     ]
   },
   "jor": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Hussein Ammouta",
     "players": [
@@ -14387,7 +14387,7 @@
     ]
   },
   "qat": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Luis García",
     "players": [
@@ -14854,7 +14854,7 @@
     ]
   },
   "sui": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Murat Yakın",
     "players": [
@@ -15274,7 +15274,7 @@
     ]
   },
   "mar": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Walid Regragui",
     "players": [
@@ -15854,7 +15854,7 @@
     ]
   },
   "civ": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Emerse Faé",
     "players": [
@@ -16361,7 +16361,7 @@
     ]
   },
   "jpn": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Hajime Moriyasu",
     "players": [
@@ -16875,7 +16875,7 @@
     ]
   },
   "tun": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Faouzi Benzarti",
     "players": [
@@ -17359,7 +17359,7 @@
     ]
   },
   "bel": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Domenico Tedesco",
     "players": [
@@ -17779,7 +17779,7 @@
     ]
   },
   "gha": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Otto Addo",
     "players": [
@@ -18070,7 +18070,7 @@
     ]
   },
   "pan": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Thomas Christiansen",
     "players": [
@@ -18079,7 +18079,7 @@
         "position": "GK",
         "age": 32,
         "dob": "1994-05-01",
-        "caps": 4,
+        "caps": 5,
         "goals": 0,
         "club": "Estudiantes de Mérida",
         "tier": "core"
@@ -18109,7 +18109,7 @@
         "position": "DEF",
         "age": 26,
         "dob": "2000-02-03",
-        "caps": 34,
+        "caps": 37,
         "goals": 3,
         "club": "Minnesota United",
         "tier": "core"
@@ -18119,7 +18119,7 @@
         "position": "DEF",
         "age": 29,
         "dob": "1997-11-24",
-        "caps": 15,
+        "caps": 16,
         "goals": 1,
         "club": "Universitario",
         "tier": "core"
@@ -18129,7 +18129,7 @@
         "position": "DEF",
         "age": 20,
         "dob": "2006-03-04",
-        "caps": 2,
+        "caps": 3,
         "goals": 0,
         "club": "Los Angeles 2",
         "tier": "core"
@@ -18139,9 +18139,29 @@
         "position": "DEF",
         "age": 21,
         "dob": "2005-01-23",
-        "caps": 1,
+        "caps": 2,
         "goals": 0,
         "club": "Auda",
+        "tier": "core"
+      },
+      {
+        "name": "Kevin Bernal",
+        "position": "DEF",
+        "age": 21,
+        "dob": "2005-08-05",
+        "caps": 1,
+        "goals": 0,
+        "club": "Tauro",
+        "tier": "core"
+      },
+      {
+        "name": "Julio Rodríguez",
+        "position": "DEF",
+        "age": 21,
+        "dob": "2005-03-09",
+        "caps": 1,
+        "goals": 0,
+        "club": "Plaza Amador",
         "tier": "core"
       },
       {
@@ -18155,31 +18175,11 @@
         "tier": "core"
       },
       {
-        "name": "Kevin Bernal",
-        "position": "DEF",
-        "age": 21,
-        "dob": "2005-08-05",
-        "caps": 0,
-        "goals": 0,
-        "club": "Tauro",
-        "tier": "core"
-      },
-      {
-        "name": "Julio Rodríguez",
-        "position": "DEF",
-        "age": 21,
-        "dob": "2005-03-09",
-        "caps": 0,
-        "goals": 0,
-        "club": "Plaza Amador",
-        "tier": "core"
-      },
-      {
         "name": "Jimar Sánchez",
         "position": "DEF",
         "age": 23,
         "dob": "2003-11-29",
-        "caps": 0,
+        "caps": 1,
         "goals": 0,
         "club": "Plaza Amador",
         "tier": "core"
@@ -18189,7 +18189,7 @@
         "position": "DEF",
         "age": 21,
         "dob": "2005-04-30",
-        "caps": 0,
+        "caps": 1,
         "goals": 0,
         "club": "Plaza Amador",
         "tier": "core"
@@ -18199,7 +18199,7 @@
         "position": "MID",
         "age": 25,
         "dob": "2000-12-12",
-        "caps": 22,
+        "caps": 25,
         "goals": 1,
         "club": "Emelec",
         "tier": "core"
@@ -18209,7 +18209,7 @@
         "position": "MID",
         "age": 26,
         "dob": "2000-11-15",
-        "caps": 6,
+        "caps": 7,
         "goals": 0,
         "club": "Caracas",
         "tier": "core"
@@ -18219,7 +18219,7 @@
         "position": "MID",
         "age": 21,
         "dob": "2005-05-24",
-        "caps": 3,
+        "caps": 4,
         "goals": 0,
         "club": "New York Red Bulls",
         "tier": "core"
@@ -18229,7 +18229,7 @@
         "position": "MID",
         "age": 27,
         "dob": "1999-07-23",
-        "caps": 1,
+        "caps": 2,
         "goals": 0,
         "club": "Plaza Amador",
         "tier": "core"
@@ -18239,7 +18239,7 @@
         "position": "MID",
         "age": 20,
         "dob": "2006-11-11",
-        "caps": 0,
+        "caps": 1,
         "goals": 0,
         "club": "Árabe Unido",
         "tier": "core"
@@ -18249,7 +18249,7 @@
         "position": "MID",
         "age": 17,
         "dob": "2009-06-07",
-        "caps": 0,
+        "caps": 1,
         "goals": 0,
         "club": "Tauro",
         "tier": "core"
@@ -18259,7 +18259,7 @@
         "position": "MID",
         "age": 17,
         "dob": "2009-10-22",
-        "caps": 0,
+        "caps": 1,
         "goals": 0,
         "club": "Veraguas United",
         "tier": "core"
@@ -18269,7 +18269,7 @@
         "position": "MID",
         "age": 24,
         "dob": "2002-03-06",
-        "caps": 0,
+        "caps": 1,
         "goals": 0,
         "club": "Portuguesa",
         "tier": "core"
@@ -18279,7 +18279,7 @@
         "position": "FWD",
         "age": 21,
         "dob": "2005-05-07",
-        "caps": 0,
+        "caps": 1,
         "goals": 0,
         "club": "Veraguas United",
         "tier": "core"
@@ -18289,7 +18289,7 @@
         "position": "FWD",
         "age": 20,
         "dob": "2006-01-06",
-        "caps": 0,
+        "caps": 1,
         "goals": 0,
         "club": "Plaza Amador",
         "tier": "core"
@@ -18309,7 +18309,7 @@
         "position": "GK",
         "age": 31,
         "dob": "1994-12-25",
-        "caps": 52,
+        "caps": 53,
         "goals": 0,
         "club": "Al-Fayha",
         "tier": "extended"
@@ -18349,7 +18349,7 @@
         "position": "DEF",
         "age": 30,
         "dob": "1996-02-11",
-        "caps": 100,
+        "caps": 102,
         "goals": 9,
         "club": "Beşiktaş",
         "tier": "extended"
@@ -18369,7 +18369,7 @@
         "position": "DEF",
         "age": 28,
         "dob": "1998-10-16",
-        "caps": 53,
+        "caps": 55,
         "goals": 1,
         "club": "LASK",
         "tier": "extended"
@@ -18389,7 +18389,7 @@
         "position": "DEF",
         "age": 28,
         "dob": "1998-04-02",
-        "caps": 45,
+        "caps": 46,
         "goals": 3,
         "club": "Slovan Bratislava",
         "tier": "extended"
@@ -18399,7 +18399,7 @@
         "position": "DEF",
         "age": 25,
         "dob": "2001-06-03",
-        "caps": 35,
+        "caps": 37,
         "goals": 1,
         "club": "Norwich City",
         "tier": "extended"
@@ -18409,7 +18409,7 @@
         "position": "DEF",
         "age": 29,
         "dob": "1997-01-26",
-        "caps": 26,
+        "caps": 28,
         "goals": 2,
         "club": "Puerto Cabello",
         "tier": "extended"
@@ -18419,7 +18419,7 @@
         "position": "DEF",
         "age": 28,
         "dob": "1998-09-01",
-        "caps": 21,
+        "caps": 23,
         "goals": 0,
         "club": "Universitario",
         "tier": "extended"
@@ -18589,7 +18589,7 @@
         "position": "MID",
         "age": 28,
         "dob": "1998-11-28",
-        "caps": 75,
+        "caps": 77,
         "goals": 3,
         "club": "UNAM",
         "tier": "extended"
@@ -18599,7 +18599,7 @@
         "position": "MID",
         "age": 29,
         "dob": "1997-02-06",
-        "caps": 71,
+        "caps": 73,
         "goals": 2,
         "club": "Slovan Bratislava",
         "tier": "extended"
@@ -18627,7 +18627,7 @@
     ]
   },
   "ury": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Marcelo Bielsa",
     "players": [
@@ -18944,7 +18944,7 @@
         "dob": "1986-06-16",
         "caps": 137,
         "goals": 0,
-        "club": "Estudiantes",
+        "club": "Retired",
         "tier": "extended"
       },
       {
@@ -19210,7 +19210,7 @@
     ]
   },
   "sen": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Aliou Cissé",
     "players": [
@@ -19760,7 +19760,7 @@
     ]
   },
   "nor": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Ståle Solbakken",
     "players": [
@@ -20080,7 +20080,7 @@
       {
         "name": "Fredrik Aursnes",
         "position": "MID",
-        "age": 30,
+        "age": 31,
         "dob": "1995-12-10",
         "caps": 32,
         "goals": 1,
@@ -20130,7 +20130,7 @@
     ]
   },
   "dza": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Vladimir Petković",
     "players": [
@@ -20642,7 +20642,7 @@
     ]
   },
   "aut": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "status": "preliminary",
     "manager": "Ralf Rangnick",
     "players": [
