@@ -1,6 +1,6 @@
 {
   "eng": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Thomas Tuchel",
     "players": [
@@ -550,7 +550,7 @@
     ]
   },
   "bra": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Dorival Júnior",
     "players": [
@@ -744,7 +744,7 @@
       {
         "name": "Marlon Gomes",
         "position": "MID",
-        "age": 22,
+        "age": 23,
         "dob": "2003-12-14",
         "caps": 2,
         "goals": 0,
@@ -766,7 +766,7 @@
       {
         "name": "Raphinha",
         "position": "FWD",
-        "age": 29,
+        "age": 30,
         "dob": "1996-12-14",
         "caps": 44,
         "goals": 12,
@@ -1132,7 +1132,7 @@
     ]
   },
   "fra": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Didier Deschamps",
     "players": [
@@ -1592,7 +1592,7 @@
     ]
   },
   "arg": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Lionel Scaloni",
     "players": [
@@ -2177,7 +2177,7 @@
     ]
   },
   "esp": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Luis de la Fuente",
     "players": [
@@ -2737,7 +2737,7 @@
     ]
   },
   "deu": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Julian Nagelsmann",
     "players": [
@@ -3317,7 +3317,7 @@
     ]
   },
   "prt": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Roberto Martínez",
     "players": [
@@ -3727,7 +3727,7 @@
       {
         "name": "Francisco Conceição",
         "position": "FWD",
-        "age": 23,
+        "age": 24,
         "dob": "2002-12-14",
         "caps": 23,
         "goals": 4,
@@ -3767,7 +3767,7 @@
     ]
   },
   "nld": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Ronald Koeman",
     "players": [
@@ -4217,7 +4217,7 @@
     ]
   },
   "usa": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Mauricio Pochettino",
     "players": [
@@ -4226,9 +4226,21 @@
         "position": "GK",
         "age": 28,
         "dob": "1998-09-02",
-        "caps": 20,
+        "caps": 21,
         "goals": 0,
         "club": "New York City FC",
+        "number": 1,
+        "tier": "core"
+      },
+      {
+        "name": "Brian Schwake",
+        "position": "GK",
+        "age": 25,
+        "dob": "2001-08-24",
+        "caps": 3,
+        "goals": 0,
+        "club": "Nashville SC",
+        "number": 23,
         "tier": "core"
       },
       {
@@ -4239,16 +4251,7 @@
         "caps": 2,
         "goals": 0,
         "club": "Chicago Fire",
-        "tier": "core"
-      },
-      {
-        "name": "Brian Schwake",
-        "position": "GK",
-        "age": 25,
-        "dob": "2001-08-24",
-        "caps": 2,
-        "goals": 0,
-        "club": "Nashville SC",
+        "number": 24,
         "tier": "core"
       },
       {
@@ -4259,6 +4262,7 @@
         "caps": 0,
         "goals": 0,
         "club": "Seattle Sounders",
+        "number": 25,
         "tier": "core"
       },
       {
@@ -4266,9 +4270,10 @@
         "position": "DEF",
         "age": 26,
         "dob": "2000-07-06",
-        "caps": 14,
+        "caps": 15,
         "goals": 0,
         "club": "New York City FC",
+        "number": 6,
         "tier": "core"
       },
       {
@@ -4276,9 +4281,10 @@
         "position": "DEF",
         "age": 19,
         "dob": "2007-10-19",
-        "caps": 4,
+        "caps": 5,
         "goals": 0,
         "club": "Philadelphia Union",
+        "number": 12,
         "tier": "core"
       },
       {
@@ -4286,9 +4292,10 @@
         "position": "DEF",
         "age": 25,
         "dob": "2001-04-23",
-        "caps": 3,
+        "caps": 4,
         "goals": 0,
         "club": "Philadelphia Union",
+        "number": 4,
         "tier": "core"
       },
       {
@@ -4296,9 +4303,10 @@
         "position": "DEF",
         "age": 21,
         "dob": "2005-03-31",
-        "caps": 1,
+        "caps": 2,
         "goals": 0,
         "club": "Nashville SC",
+        "number": 22,
         "tier": "core"
       },
       {
@@ -4306,29 +4314,10 @@
         "position": "DEF",
         "age": 23,
         "dob": "2003-02-10",
-        "caps": 0,
+        "caps": 1,
         "goals": 0,
         "club": "Santos Laguna",
-        "tier": "core"
-      },
-      {
-        "name": "Stuart Hawkins",
-        "position": "DEF",
-        "age": 20,
-        "dob": "2006-09-18",
-        "caps": 0,
-        "goals": 0,
-        "club": "Seattle Sounders",
-        "tier": "core"
-      },
-      {
-        "name": "Anthony Markanich",
-        "position": "DEF",
-        "age": 26,
-        "dob": "1999-12-26",
-        "caps": 0,
-        "goals": 0,
-        "club": "Minnesota United",
+        "number": 2,
         "tier": "core"
       },
       {
@@ -4336,9 +4325,32 @@
         "position": "DEF",
         "age": 21,
         "dob": "2005-02-17",
-        "caps": 0,
+        "caps": 1,
         "goals": 0,
         "club": "FC Dallas",
+        "number": 5,
+        "tier": "core"
+      },
+      {
+        "name": "Anthony Markanich",
+        "position": "DEF",
+        "age": 26,
+        "dob": "1999-12-26",
+        "caps": 1,
+        "goals": 0,
+        "club": "Minnesota United",
+        "number": 21,
+        "tier": "core"
+      },
+      {
+        "name": "Stuart Hawkins",
+        "position": "DEF",
+        "age": 20,
+        "dob": "2006-09-18",
+        "caps": 1,
+        "goals": 0,
+        "club": "Seattle Sounders",
+        "number": 26,
         "tier": "core"
       },
       {
@@ -4349,6 +4361,7 @@
         "caps": 0,
         "goals": 0,
         "club": "San Jose Earthquakes",
+        "number": 3,
         "tier": "core"
       },
       {
@@ -4356,9 +4369,10 @@
         "position": "MID",
         "age": 23,
         "dob": "2003-08-26",
-        "caps": 4,
+        "caps": 5,
         "goals": 0,
         "club": "Colorado Rapids",
+        "number": 10,
         "tier": "core"
       },
       {
@@ -4366,9 +4380,54 @@
         "position": "MID",
         "age": 17,
         "dob": "2009-04-06",
-        "caps": 4,
+        "caps": 5,
         "goals": 0,
         "club": "New York Red Bulls",
+        "number": 13,
+        "tier": "core"
+      },
+      {
+        "name": "Taha Habroune",
+        "position": "MID",
+        "age": 20,
+        "dob": "2006-02-05",
+        "caps": 1,
+        "goals": 0,
+        "club": "Columbus Crew",
+        "number": 8,
+        "tier": "core"
+      },
+      {
+        "name": "Beau Leroux",
+        "position": "MID",
+        "age": 23,
+        "dob": "2003-08-31",
+        "caps": 1,
+        "goals": 0,
+        "club": "San Jose Earthquakes",
+        "number": 14,
+        "tier": "core"
+      },
+      {
+        "name": "Matthew Corcoran",
+        "position": "MID",
+        "age": 20,
+        "dob": "2006-02-17",
+        "caps": 1,
+        "goals": 0,
+        "club": "Nashville SC",
+        "number": 16,
+        "tier": "core"
+      },
+      {
+        "name": "Niko Tsakiris",
+        "position": "MID",
+        "age": 21,
+        "dob": "2005-06-19",
+        "caps": 1,
+        "goals": 0,
+        "club": "San Jose Earthquakes",
+        "number": 20,
         "tier": "core"
       },
       {
@@ -4379,46 +4438,7 @@
         "caps": 0,
         "goals": 0,
         "club": "Seattle Sounders",
-        "tier": "core"
-      },
-      {
-        "name": "Matthew Corcoran",
-        "position": "MID",
-        "age": 20,
-        "dob": "2006-02-17",
-        "caps": 0,
-        "goals": 0,
-        "club": "Nashville SC",
-        "tier": "core"
-      },
-      {
-        "name": "Taha Habroune",
-        "position": "MID",
-        "age": 20,
-        "dob": "2006-02-05",
-        "caps": 0,
-        "goals": 0,
-        "club": "Columbus Crew",
-        "tier": "core"
-      },
-      {
-        "name": "Beau Leroux",
-        "position": "MID",
-        "age": 23,
-        "dob": "2003-08-31",
-        "caps": 0,
-        "goals": 0,
-        "club": "San Jose Earthquakes",
-        "tier": "core"
-      },
-      {
-        "name": "Niko Tsakiris",
-        "position": "MID",
-        "age": 21,
-        "dob": "2005-06-19",
-        "caps": 0,
-        "goals": 0,
-        "club": "San Jose Earthquakes",
+        "number": 15,
         "tier": "core"
       },
       {
@@ -4429,6 +4449,7 @@
         "caps": 0,
         "goals": 0,
         "club": "Sporting Kansas City",
+        "number": 18,
         "tier": "core"
       },
       {
@@ -4436,9 +4457,10 @@
         "position": "FWD",
         "age": 23,
         "dob": "2003-10-14",
-        "caps": 11,
-        "goals": 1,
+        "caps": 12,
+        "goals": 2,
         "club": "New York Red Bulls",
+        "number": 7,
         "tier": "core"
       },
       {
@@ -4446,9 +4468,10 @@
         "position": "FWD",
         "age": 18,
         "dob": "2008-03-24",
-        "caps": 6,
-        "goals": 5,
+        "caps": 7,
+        "goals": 6,
         "club": "New York Red Bulls",
+        "number": 19,
         "tier": "core"
       },
       {
@@ -4456,9 +4479,10 @@
         "position": "FWD",
         "age": 19,
         "dob": "2007-05-14",
-        "caps": 4,
+        "caps": 5,
         "goals": 2,
         "club": "Orlando City",
+        "number": 9,
         "tier": "core"
       },
       {
@@ -4466,9 +4490,10 @@
         "position": "FWD",
         "age": 17,
         "dob": "2009-09-28",
-        "caps": 4,
-        "goals": 1,
+        "caps": 5,
+        "goals": 3,
         "club": "Philadelphia Union",
+        "number": 11,
         "tier": "core"
       },
       {
@@ -4476,9 +4501,10 @@
         "position": "FWD",
         "age": 27,
         "dob": "1999-06-29",
-        "caps": 0,
+        "caps": 1,
         "goals": 0,
         "club": "Philadelphia Union",
+        "number": 17,
         "tier": "core"
       },
       {
@@ -4774,7 +4800,7 @@
     ]
   },
   "mex": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Javier Aguirre",
     "players": [
@@ -5354,7 +5380,7 @@
     ]
   },
   "sco": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Steve Clarke",
     "players": [
@@ -5854,7 +5880,7 @@
     ]
   },
   "hti": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Marc Collat",
     "players": [
@@ -6274,7 +6300,7 @@
     ]
   },
   "pry": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Alfaro Moreno",
     "players": [
@@ -6857,7 +6883,7 @@
     ]
   },
   "aus": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Tony Popovic",
     "players": [
@@ -7437,7 +7463,7 @@
     ]
   },
   "cuw": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Dick Advocaat",
     "players": [
@@ -7774,7 +7800,7 @@
     ]
   },
   "ecu": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Sebastián Beccacece",
     "players": [
@@ -8297,7 +8323,7 @@
     ]
   },
   "rsa": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Hugo Broos",
     "players": [
@@ -8326,7 +8352,7 @@
       {
         "name": "Sipho Chaine",
         "position": "GK",
-        "age": 29,
+        "age": 30,
         "dob": "1996-12-14",
         "caps": 5,
         "goals": 0,
@@ -8880,7 +8906,7 @@
     ]
   },
   "kor": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Hong Myung-bo",
     "players": [
@@ -9393,7 +9419,7 @@
     ]
   },
   "can": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Jesse Marsch",
     "players": [
@@ -9973,7 +9999,7 @@
     ]
   },
   "egy": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Hossam Hassan",
     "players": [
@@ -10424,7 +10450,7 @@
     ]
   },
   "irn": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Amir Ghalenoei",
     "players": [
@@ -11008,7 +11034,7 @@
     ]
   },
   "nzl": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Darren Bazeley",
     "players": [
@@ -11468,7 +11494,7 @@
     ]
   },
   "cpv": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Bubista",
     "players": [
@@ -11825,7 +11851,7 @@
     ]
   },
   "sau": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Roberto Mancini",
     "players": [
@@ -12382,7 +12408,7 @@
     ]
   },
   "uzb": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Srecko Katanec",
     "players": [
@@ -12963,7 +12989,7 @@
     ]
   },
   "col": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Néstor Lorenzo",
     "players": [
@@ -13546,7 +13572,7 @@
     ]
   },
   "hrv": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Zlatko Dalić",
     "players": [
@@ -13956,7 +13982,7 @@
     ]
   },
   "jor": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Hussein Ammouta",
     "players": [
@@ -14387,7 +14413,7 @@
     ]
   },
   "qat": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Luis García",
     "players": [
@@ -14854,7 +14880,7 @@
     ]
   },
   "sui": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Murat Yakın",
     "players": [
@@ -15274,7 +15300,7 @@
     ]
   },
   "mar": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Walid Regragui",
     "players": [
@@ -15854,7 +15880,7 @@
     ]
   },
   "civ": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Emerse Faé",
     "players": [
@@ -16384,7 +16410,7 @@
     ]
   },
   "jpn": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Hajime Moriyasu",
     "players": [
@@ -16898,7 +16924,7 @@
     ]
   },
   "tun": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Faouzi Benzarti",
     "players": [
@@ -17382,7 +17408,7 @@
     ]
   },
   "bel": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Domenico Tedesco",
     "players": [
@@ -17802,7 +17828,7 @@
     ]
   },
   "gha": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Otto Addo",
     "players": [
@@ -18093,7 +18119,7 @@
     ]
   },
   "pan": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Thomas Christiansen",
     "players": [
@@ -18650,7 +18676,7 @@
     ]
   },
   "ury": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Marcelo Bielsa",
     "players": [
@@ -19233,7 +19259,7 @@
     ]
   },
   "sen": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Aliou Cissé",
     "players": [
@@ -19783,7 +19809,7 @@
     ]
   },
   "nor": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Ståle Solbakken",
     "players": [
@@ -20153,7 +20179,7 @@
     ]
   },
   "dza": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Vladimir Petković",
     "players": [
@@ -20665,7 +20691,7 @@
     ]
   },
   "aut": {
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "status": "preliminary",
     "manager": "Ralf Rangnick",
     "players": [
