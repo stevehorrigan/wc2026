@@ -1,6 +1,6 @@
 {
   "eng": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Thomas Tuchel",
     "players": [
@@ -380,7 +380,7 @@
       {
         "name": "Rico Lewis",
         "position": "DEF",
-        "age": 21,
+        "age": 22,
         "dob": "2004-12-21",
         "caps": 5,
         "goals": 0,
@@ -550,7 +550,7 @@
     ]
   },
   "bra": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Dorival Júnior",
     "players": [
@@ -1132,7 +1132,7 @@
     ]
   },
   "fra": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Didier Deschamps",
     "players": [
@@ -1592,7 +1592,7 @@
     ]
   },
   "arg": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Lionel Scaloni",
     "players": [
@@ -2177,7 +2177,7 @@
     ]
   },
   "esp": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Luis de la Fuente",
     "players": [
@@ -2737,7 +2737,7 @@
     ]
   },
   "deu": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Julian Nagelsmann",
     "players": [
@@ -3317,7 +3317,7 @@
     ]
   },
   "prt": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Roberto Martínez",
     "players": [
@@ -3767,7 +3767,7 @@
     ]
   },
   "nld": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Ronald Koeman",
     "players": [
@@ -4217,7 +4217,7 @@
     ]
   },
   "usa": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Mauricio Pochettino",
     "players": [
@@ -4800,7 +4800,7 @@
     ]
   },
   "mex": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Javier Aguirre",
     "players": [
@@ -5380,7 +5380,7 @@
     ]
   },
   "sco": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Steve Clarke",
     "players": [
@@ -5880,7 +5880,7 @@
     ]
   },
   "hti": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Marc Collat",
     "players": [
@@ -6300,7 +6300,7 @@
     ]
   },
   "pry": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Alfaro Moreno",
     "players": [
@@ -6883,7 +6883,7 @@
     ]
   },
   "aus": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Tony Popovic",
     "players": [
@@ -7463,7 +7463,7 @@
     ]
   },
   "cuw": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Dick Advocaat",
     "players": [
@@ -7800,7 +7800,7 @@
     ]
   },
   "ecu": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Sebastián Beccacece",
     "players": [
@@ -8323,7 +8323,7 @@
     ]
   },
   "rsa": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Hugo Broos",
     "players": [
@@ -8684,16 +8684,6 @@
         "tier": "extended"
       },
       {
-        "name": "Siyabonga Ngezana",
-        "position": "DEF",
-        "age": 29,
-        "dob": "1997-07-15",
-        "caps": 12,
-        "goals": 0,
-        "club": "FCSB",
-        "tier": "extended"
-      },
-      {
         "name": "Kamogelo Sebelebele",
         "position": "DEF",
         "age": 24,
@@ -8709,16 +8699,6 @@
         "age": 22,
         "dob": "2004-02-05",
         "caps": 6,
-        "goals": 0,
-        "club": "Mamelodi Sundowns",
-        "tier": "extended"
-      },
-      {
-        "name": "Malibongwe Khoza",
-        "position": "DEF",
-        "age": 22,
-        "dob": "2004-03-16",
-        "caps": 4,
         "goals": 0,
         "club": "Mamelodi Sundowns",
         "tier": "extended"
@@ -8751,16 +8731,6 @@
         "caps": 2,
         "goals": 0,
         "club": "Mamelodi Sundowns",
-        "tier": "extended"
-      },
-      {
-        "name": "Thabo Moloisane",
-        "position": "DEF",
-        "age": 27,
-        "dob": "1999-02-24",
-        "caps": 2,
-        "goals": 0,
-        "club": "Kaizer Chiefs",
         "tier": "extended"
       },
       {
@@ -8814,26 +8784,6 @@
         "tier": "extended"
       },
       {
-        "name": "Keegan Allan",
-        "position": "DEF",
-        "age": 26,
-        "dob": "2000-08-07",
-        "caps": 0,
-        "goals": 0,
-        "club": "AmaZulu",
-        "tier": "extended"
-      },
-      {
-        "name": "Fezile Gcaba",
-        "position": "DEF",
-        "age": 27,
-        "dob": "1999-03-03",
-        "caps": 0,
-        "goals": 0,
-        "club": "Durban City",
-        "tier": "extended"
-      },
-      {
         "name": "Luke Le Roux",
         "position": "MID",
         "age": 26,
@@ -8854,16 +8804,6 @@
         "tier": "extended"
       },
       {
-        "name": "Sipho Mbule",
-        "position": "MID",
-        "age": 28,
-        "dob": "1998-03-22",
-        "caps": 8,
-        "goals": 0,
-        "club": "Zakho",
-        "tier": "extended"
-      },
-      {
         "name": "Ndamulelo Maphangule",
         "position": "MID",
         "age": 27,
@@ -8871,16 +8811,6 @@
         "caps": 3,
         "goals": 0,
         "club": "Polokwane City",
-        "tier": "extended"
-      },
-      {
-        "name": "Mduduzi Shabalala",
-        "position": "MID",
-        "age": 22,
-        "dob": "2004-01-20",
-        "caps": 1,
-        "goals": 0,
-        "club": "Kaizer Chiefs",
         "tier": "extended"
       },
       {
@@ -8902,11 +8832,81 @@
         "goals": 0,
         "club": "Orlando Pirates",
         "tier": "extended"
+      },
+      {
+        "name": "Themba Zwane (vice-captain)",
+        "position": "FWD",
+        "age": 37,
+        "dob": "1989-08-03",
+        "caps": 57,
+        "goals": 12,
+        "club": "Mamelodi Sundowns",
+        "tier": "extended"
+      },
+      {
+        "name": "Evidence Makgopa",
+        "position": "FWD",
+        "age": 26,
+        "dob": "2000-06-05",
+        "caps": 32,
+        "goals": 6,
+        "club": "Orlando Pirates",
+        "tier": "extended"
+      },
+      {
+        "name": "Bongokuhle Hlongwane",
+        "position": "FWD",
+        "age": 26,
+        "dob": "2000-06-20",
+        "caps": 19,
+        "goals": 4,
+        "club": "Minnesota United",
+        "tier": "extended"
+      },
+      {
+        "name": "Thapelo Maseko",
+        "position": "FWD",
+        "age": 23,
+        "dob": "2003-11-11",
+        "caps": 14,
+        "goals": 2,
+        "club": "Copenhagen",
+        "tier": "extended"
+      },
+      {
+        "name": "Mohau Nkota",
+        "position": "FWD",
+        "age": 22,
+        "dob": "2004-11-09",
+        "caps": 9,
+        "goals": 2,
+        "club": "Orlando Pirates",
+        "tier": "extended"
+      },
+      {
+        "name": "Patrick Maswanganyi",
+        "position": "FWD",
+        "age": 28,
+        "dob": "1998-04-04",
+        "caps": 5,
+        "goals": 2,
+        "club": "Al-Khaldiya",
+        "tier": "extended"
+      },
+      {
+        "name": "Yanela Mbuthuma",
+        "position": "FWD",
+        "age": 24,
+        "dob": "2002-02-23",
+        "caps": 3,
+        "goals": 0,
+        "club": "Orlando Pirates",
+        "tier": "extended"
       }
     ]
   },
   "kor": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Hong Myung-bo",
     "players": [
@@ -9419,7 +9419,7 @@
     ]
   },
   "can": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Jesse Marsch",
     "players": [
@@ -9839,7 +9839,7 @@
       {
         "name": "Stephen Eustáquio (vice-captain)",
         "position": "MID",
-        "age": 29,
+        "age": 30,
         "dob": "1996-12-21",
         "caps": 64,
         "goals": 5,
@@ -9999,7 +9999,7 @@
     ]
   },
   "egy": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Hossam Hassan",
     "players": [
@@ -10288,26 +10288,6 @@
         "tier": "extended"
       },
       {
-        "name": "Mohamed Sobhi",
-        "position": "GK",
-        "age": 27,
-        "dob": "1999-07-15",
-        "caps": 6,
-        "goals": 0,
-        "club": "Zamalek",
-        "tier": "extended"
-      },
-      {
-        "name": "Mohamed Hamdy",
-        "position": "DEF",
-        "age": 31,
-        "dob": "1995-03-15",
-        "caps": 36,
-        "goals": 1,
-        "club": "Pyramids",
-        "tier": "extended"
-      },
-      {
         "name": "Yasser Ibrahim",
         "position": "DEF",
         "age": 33,
@@ -10325,26 +10305,6 @@
         "caps": 7,
         "goals": 0,
         "club": "Al Masry",
-        "tier": "extended"
-      },
-      {
-        "name": "Ahmed Eid",
-        "position": "DEF",
-        "age": 25,
-        "dob": "2001-01-02",
-        "caps": 5,
-        "goals": 0,
-        "club": "Al Ahly",
-        "tier": "extended"
-      },
-      {
-        "name": "Mohamed Ismail",
-        "position": "DEF",
-        "age": 27,
-        "dob": "1999-08-01",
-        "caps": 1,
-        "goals": 0,
-        "club": "Zamalek",
         "tier": "extended"
       },
       {
@@ -10388,16 +10348,6 @@
         "tier": "extended"
       },
       {
-        "name": "Mohamed Shehata",
-        "position": "MID",
-        "age": 25,
-        "dob": "2001-02-08",
-        "caps": 9,
-        "goals": 0,
-        "club": "Zamalek",
-        "tier": "extended"
-      },
-      {
         "name": "Mostafa Mohamed",
         "position": "FWD",
         "age": 29,
@@ -10405,16 +10355,6 @@
         "caps": 61,
         "goals": 14,
         "club": "Konyaspor",
-        "tier": "extended"
-      },
-      {
-        "name": "Salah Mohsen",
-        "position": "FWD",
-        "age": 28,
-        "dob": "1998-09-01",
-        "caps": 10,
-        "goals": 1,
-        "club": "Al Masry",
         "tier": "extended"
       },
       {
@@ -10450,7 +10390,7 @@
     ]
   },
   "irn": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Amir Ghalenoei",
     "players": [
@@ -11024,7 +10964,7 @@
       {
         "name": "Shahriyar Moghanlou",
         "position": "FWD",
-        "age": 31,
+        "age": 32,
         "dob": "1994-12-21",
         "caps": 24,
         "goals": 2,
@@ -11034,7 +10974,7 @@
     ]
   },
   "nzl": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Darren Bazeley",
     "players": [
@@ -11494,7 +11434,7 @@
     ]
   },
   "cpv": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Bubista",
     "players": [
@@ -11851,7 +11791,7 @@
     ]
   },
   "sau": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Roberto Mancini",
     "players": [
@@ -12408,7 +12348,7 @@
     ]
   },
   "uzb": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Srecko Katanec",
     "players": [
@@ -12989,7 +12929,7 @@
     ]
   },
   "col": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Néstor Lorenzo",
     "players": [
@@ -13572,7 +13512,7 @@
     ]
   },
   "hrv": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Zlatko Dalić",
     "players": [
@@ -13982,7 +13922,7 @@
     ]
   },
   "jor": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Hussein Ammouta",
     "players": [
@@ -14413,7 +14353,7 @@
     ]
   },
   "qat": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Luis García",
     "players": [
@@ -14880,7 +14820,7 @@
     ]
   },
   "sui": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Murat Yakın",
     "players": [
@@ -15300,7 +15240,7 @@
     ]
   },
   "mar": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Walid Regragui",
     "players": [
@@ -15638,36 +15578,6 @@
         "tier": "extended"
       },
       {
-        "name": "Romain Saïss",
-        "position": "DEF",
-        "age": 36,
-        "dob": "1990-03-26",
-        "caps": 86,
-        "goals": 3,
-        "club": "Unattached",
-        "tier": "extended"
-      },
-      {
-        "name": "Jawad El Yamiq",
-        "position": "DEF",
-        "age": 34,
-        "dob": "1992-02-29",
-        "caps": 31,
-        "goals": 3,
-        "club": "Eyüpspor",
-        "tier": "extended"
-      },
-      {
-        "name": "Adam Masina",
-        "position": "DEF",
-        "age": 32,
-        "dob": "1994-01-02",
-        "caps": 29,
-        "goals": 0,
-        "club": "Retired",
-        "tier": "extended"
-      },
-      {
         "name": "Youssef Belammari",
         "position": "DEF",
         "age": 28,
@@ -15848,16 +15758,6 @@
         "tier": "extended"
       },
       {
-        "name": "Eliesse Ben Seghir",
-        "position": "FWD",
-        "age": 21,
-        "dob": "2005-02-16",
-        "caps": 20,
-        "goals": 3,
-        "club": "Bayer Leverkusen",
-        "tier": "extended"
-      },
-      {
         "name": "Amine Adli",
         "position": "FWD",
         "age": 26,
@@ -15876,11 +15776,51 @@
         "goals": 0,
         "club": "Villarreal",
         "tier": "extended"
+      },
+      {
+        "name": "Ayoube Amaimouni",
+        "position": "FWD",
+        "age": 22,
+        "dob": "2004-11-30",
+        "caps": 4,
+        "goals": 0,
+        "club": "Eintracht Frankfurt",
+        "tier": "extended"
+      },
+      {
+        "name": "Tawfik Bentayeb",
+        "position": "FWD",
+        "age": 24,
+        "dob": "2002-01-14",
+        "caps": 2,
+        "goals": 0,
+        "club": "Anderlecht",
+        "tier": "extended"
+      },
+      {
+        "name": "Soufiane Benjdida",
+        "position": "FWD",
+        "age": 25,
+        "dob": "2001-09-05",
+        "caps": 1,
+        "goals": 2,
+        "club": "Al Ahly",
+        "tier": "extended"
+      },
+      {
+        "name": "Othmane Maamma",
+        "position": "FWD",
+        "age": 21,
+        "dob": "2005-10-06",
+        "caps": 1,
+        "goals": 0,
+        "club": "Watford",
+        "tier": "extended"
       }
     ]
   },
   "civ": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Emerse Faé",
     "players": [
@@ -16198,26 +16138,6 @@
         "tier": "extended"
       },
       {
-        "name": "Jean-Philippe Gbamin",
-        "position": "DEF",
-        "age": 31,
-        "dob": "1995-09-25",
-        "caps": 24,
-        "goals": 0,
-        "club": "CSKA Sofia",
-        "tier": "extended"
-      },
-      {
-        "name": "Willy Boly",
-        "position": "DEF",
-        "age": 35,
-        "dob": "1991-02-03",
-        "caps": 23,
-        "goals": 1,
-        "club": "Unattached",
-        "tier": "extended"
-      },
-      {
         "name": "Christopher Opéri",
         "position": "DEF",
         "age": 29,
@@ -16235,16 +16155,6 @@
         "caps": 5,
         "goals": 0,
         "club": "Auxerre",
-        "tier": "extended"
-      },
-      {
-        "name": "Armel Zohouri",
-        "position": "DEF",
-        "age": 25,
-        "dob": "2001-04-05",
-        "caps": 5,
-        "goals": 0,
-        "club": "Reims",
         "tier": "extended"
       },
       {
@@ -16308,16 +16218,6 @@
         "tier": "extended"
       },
       {
-        "name": "Wilfried Zaha",
-        "position": "FWD",
-        "age": 34,
-        "dob": "1992-11-10",
-        "caps": 36,
-        "goals": 5,
-        "club": "Unattached",
-        "tier": "extended"
-      },
-      {
         "name": "Sébastien Haller",
         "position": "FWD",
         "age": 32,
@@ -16338,16 +16238,6 @@
         "tier": "extended"
       },
       {
-        "name": "Jean-Philippe Krasso",
-        "position": "FWD",
-        "age": 29,
-        "dob": "1997-07-17",
-        "caps": 29,
-        "goals": 9,
-        "club": "Paris",
-        "tier": "extended"
-      },
-      {
         "name": "Evann Guessand",
         "position": "FWD",
         "age": 25,
@@ -16355,16 +16245,6 @@
         "caps": 23,
         "goals": 4,
         "club": "Crystal Palace",
-        "tier": "extended"
-      },
-      {
-        "name": "Vakoun Issouf Bayo",
-        "position": "FWD",
-        "age": 29,
-        "dob": "1997-01-10",
-        "caps": 12,
-        "goals": 3,
-        "club": "Udinese",
         "tier": "extended"
       },
       {
@@ -16410,7 +16290,7 @@
     ]
   },
   "jpn": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Hajime Moriyasu",
     "players": [
@@ -16924,7 +16804,7 @@
     ]
   },
   "tun": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Faouzi Benzarti",
     "players": [
@@ -17236,16 +17116,6 @@
         "tier": "extended"
       },
       {
-        "name": "Yassine Meriah",
-        "position": "DEF",
-        "age": 33,
-        "dob": "1993-07-02",
-        "caps": 95,
-        "goals": 6,
-        "club": "Club Africain",
-        "tier": "extended"
-      },
-      {
         "name": "Dylan Bronn",
         "position": "DEF",
         "age": 31,
@@ -17266,16 +17136,6 @@
         "tier": "extended"
       },
       {
-        "name": "Nader Ghandri",
-        "position": "DEF",
-        "age": 31,
-        "dob": "1995-02-18",
-        "caps": 20,
-        "goals": 0,
-        "club": "Asswehly",
-        "tier": "extended"
-      },
-      {
         "name": "Mortadha Ben Ouanes",
         "position": "DEF",
         "age": 32,
@@ -17283,16 +17143,6 @@
         "caps": 19,
         "goals": 0,
         "club": "Kasımpaşa",
-        "tier": "extended"
-      },
-      {
-        "name": "Mohamed Ben Ali",
-        "position": "DEF",
-        "age": 31,
-        "dob": "1995-02-16",
-        "caps": 5,
-        "goals": 1,
-        "club": "Espérance de Tunis",
         "tier": "extended"
       },
       {
@@ -17346,36 +17196,6 @@
         "tier": "extended"
       },
       {
-        "name": "Houssem Tka",
-        "position": "MID",
-        "age": 26,
-        "dob": "2000-08-16",
-        "caps": 4,
-        "goals": 0,
-        "club": "CR Belouizdad",
-        "tier": "extended"
-      },
-      {
-        "name": "Naïm Sliti",
-        "position": "FWD",
-        "age": 34,
-        "dob": "1992-07-27",
-        "caps": 85,
-        "goals": 16,
-        "club": "Unattached",
-        "tier": "extended"
-      },
-      {
-        "name": "Seifeddine Jaziri",
-        "position": "FWD",
-        "age": 33,
-        "dob": "1993-02-11",
-        "caps": 44,
-        "goals": 11,
-        "club": "Zamalek",
-        "tier": "extended"
-      },
-      {
         "name": "Louey Ben Farhat",
         "position": "FWD",
         "age": 20,
@@ -17408,7 +17228,7 @@
     ]
   },
   "bel": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Domenico Tedesco",
     "players": [
@@ -17828,7 +17648,7 @@
     ]
   },
   "gha": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Otto Addo",
     "players": [
@@ -18119,7 +17939,7 @@
     ]
   },
   "pan": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Thomas Christiansen",
     "players": [
@@ -18600,7 +18420,7 @@
         "dob": "2000-04-17",
         "caps": 1,
         "goals": 0,
-        "club": "Real España",
+        "club": "Jaiba Brava",
         "tier": "extended"
       },
       {
@@ -18676,7 +18496,7 @@
     ]
   },
   "ury": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Marcelo Bielsa",
     "players": [
@@ -19259,7 +19079,7 @@
     ]
   },
   "sen": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Aliou Cissé",
     "players": [
@@ -19677,26 +19497,6 @@
         "tier": "extended"
       },
       {
-        "name": "Mamadou Camara",
-        "position": "MID",
-        "age": 23,
-        "dob": "2003-01-05",
-        "caps": 3,
-        "goals": 1,
-        "club": "Al-Ahli Tripoli",
-        "tier": "extended"
-      },
-      {
-        "name": "Ousseynou Niang",
-        "position": "MID",
-        "age": 25,
-        "dob": "2001-10-12",
-        "caps": 3,
-        "goals": 1,
-        "club": "Zulte Waregem",
-        "tier": "extended"
-      },
-      {
         "name": "Sadio Mané",
         "position": "FWD",
         "age": 34,
@@ -19757,16 +19557,6 @@
         "tier": "extended"
       },
       {
-        "name": "Cheikh Sabaly",
-        "position": "FWD",
-        "age": 27,
-        "dob": "1999-03-04",
-        "caps": 12,
-        "goals": 1,
-        "club": "Vancouver Whitecaps",
-        "tier": "extended"
-      },
-      {
         "name": "Assane Diao",
         "position": "FWD",
         "age": 21,
@@ -19795,21 +19585,11 @@
         "goals": 0,
         "club": "Club Brugge",
         "tier": "extended"
-      },
-      {
-        "name": "Ousmane Sow",
-        "position": "FWD",
-        "age": 26,
-        "dob": "2000-07-05",
-        "caps": 0,
-        "goals": 0,
-        "club": "Jagiellonia Białystok",
-        "tier": "extended"
       }
     ]
   },
   "nor": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Ståle Solbakken",
     "players": [
@@ -20179,7 +19959,7 @@
     ]
   },
   "dza": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Vladimir Petković",
     "players": [
@@ -20509,16 +20289,6 @@
         "tier": "extended"
       },
       {
-        "name": "Youcef Atal",
-        "position": "DEF",
-        "age": 30,
-        "dob": "1996-05-17",
-        "caps": 55,
-        "goals": 2,
-        "club": "Unattached",
-        "tier": "extended"
-      },
-      {
         "name": "Rayan Aït-Nouri",
         "position": "DEF",
         "age": 25,
@@ -20566,16 +20336,6 @@
         "caps": 4,
         "goals": 0,
         "club": "Catanzaro",
-        "tier": "extended"
-      },
-      {
-        "name": "Ismaël Bennacer",
-        "position": "MID",
-        "age": 29,
-        "dob": "1997-12-01",
-        "caps": 57,
-        "goals": 3,
-        "club": "Al-Gharafa",
         "tier": "extended"
       },
       {
@@ -20639,16 +20399,6 @@
         "tier": "extended"
       },
       {
-        "name": "Baghdad Bounedjah",
-        "position": "FWD",
-        "age": 35,
-        "dob": "1991-11-24",
-        "caps": 86,
-        "goals": 35,
-        "club": "Al-Shamal",
-        "tier": "extended"
-      },
-      {
         "name": "Ilan Kebbal",
         "position": "FWD",
         "age": 28,
@@ -20656,16 +20406,6 @@
         "caps": 6,
         "goals": 0,
         "club": "Paris FC",
-        "tier": "extended"
-      },
-      {
-        "name": "Redouane Berkane",
-        "position": "FWD",
-        "age": 23,
-        "dob": "2003-07-07",
-        "caps": 6,
-        "goals": 2,
-        "club": "Al-Wakrah",
         "tier": "extended"
       },
       {
@@ -20691,7 +20431,7 @@
     ]
   },
   "aut": {
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "status": "preliminary",
     "manager": "Ralf Rangnick",
     "players": [
