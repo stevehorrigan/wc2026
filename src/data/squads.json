@@ -1,6 +1,6 @@
 {
   "eng": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Thomas Tuchel",
     "players": [
@@ -490,7 +490,7 @@
       {
         "name": "Ollie Watkins",
         "position": "FWD",
-        "age": 30,
+        "age": 31,
         "dob": "1995-12-30",
         "caps": 24,
         "goals": 7,
@@ -550,7 +550,7 @@
     ]
   },
   "bra": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Dorival Júnior",
     "players": [
@@ -1132,7 +1132,7 @@
     ]
   },
   "fra": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Didier Deschamps",
     "players": [
@@ -1592,7 +1592,7 @@
     ]
   },
   "arg": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Lionel Scaloni",
     "players": [
@@ -2177,7 +2177,7 @@
     ]
   },
   "esp": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Luis de la Fuente",
     "players": [
@@ -2737,7 +2737,7 @@
     ]
   },
   "deu": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Julian Nagelsmann",
     "players": [
@@ -3317,7 +3317,7 @@
     ]
   },
   "prt": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Roberto Martínez",
     "players": [
@@ -3767,7 +3767,7 @@
     ]
   },
   "nld": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Ronald Koeman",
     "players": [
@@ -4217,7 +4217,7 @@
     ]
   },
   "usa": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Mauricio Pochettino",
     "players": [
@@ -4444,7 +4444,7 @@
       {
         "name": "Owen Wolff",
         "position": "MID",
-        "age": 21,
+        "age": 22,
         "dob": "2004-12-30",
         "caps": 0,
         "goals": 0,
@@ -4459,7 +4459,7 @@
         "dob": "2003-10-14",
         "caps": 12,
         "goals": 2,
-        "club": "New York Red Bulls",
+        "club": "Atlas",
         "number": 7,
         "tier": "core"
       },
@@ -4800,7 +4800,7 @@
     ]
   },
   "mex": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Javier Aguirre",
     "players": [
@@ -5380,7 +5380,7 @@
     ]
   },
   "sco": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Steve Clarke",
     "players": [
@@ -5880,7 +5880,7 @@
     ]
   },
   "hti": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Marc Collat",
     "players": [
@@ -6050,7 +6050,7 @@
       {
         "name": "Woodensky Pierre",
         "position": "MID",
-        "age": 21,
+        "age": 22,
         "dob": "2004-12-30",
         "caps": 1,
         "goals": 0,
@@ -6270,7 +6270,7 @@
     ]
   },
   "pry": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Alfaro Moreno",
     "players": [
@@ -6853,7 +6853,7 @@
     ]
   },
   "aus": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Tony Popovic",
     "players": [
@@ -7433,7 +7433,7 @@
     ]
   },
   "cuw": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Dick Advocaat",
     "players": [
@@ -7770,7 +7770,7 @@
     ]
   },
   "ecu": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Sebastián Beccacece",
     "players": [
@@ -8293,7 +8293,7 @@
     ]
   },
   "rsa": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Hugo Broos",
     "players": [
@@ -8876,7 +8876,7 @@
     ]
   },
   "kor": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Hong Myung-bo",
     "players": [
@@ -8964,7 +8964,7 @@
         "dob": "2001-08-02",
         "caps": 7,
         "goals": 0,
-        "club": "Ulsan HD",
+        "club": "Fagiano Okayama",
         "number": 26,
         "tier": "core"
       },
@@ -9203,7 +9203,7 @@
         "dob": "2002-07-28",
         "caps": 19,
         "goals": 1,
-        "club": "Austria Wien",
+        "club": "Suwon Samsung Bluewings",
         "tier": "extended"
       },
       {
@@ -9389,7 +9389,7 @@
     ]
   },
   "can": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Jesse Marsch",
     "players": [
@@ -9969,7 +9969,7 @@
     ]
   },
   "egy": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Hossam Hassan",
     "players": [
@@ -10360,7 +10360,7 @@
     ]
   },
   "irn": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Amir Ghalenoei",
     "players": [
@@ -10944,7 +10944,7 @@
     ]
   },
   "nzl": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Darren Bazeley",
     "players": [
@@ -11404,7 +11404,7 @@
     ]
   },
   "cpv": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Bubista",
     "players": [
@@ -11761,7 +11761,7 @@
     ]
   },
   "sau": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Roberto Mancini",
     "players": [
@@ -12318,7 +12318,7 @@
     ]
   },
   "uzb": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Srecko Katanec",
     "players": [
@@ -12899,7 +12899,7 @@
     ]
   },
   "col": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Néstor Lorenzo",
     "players": [
@@ -13482,7 +13482,7 @@
     ]
   },
   "hrv": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Zlatko Dalić",
     "players": [
@@ -13892,7 +13892,7 @@
     ]
   },
   "jor": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Hussein Ammouta",
     "players": [
@@ -13904,7 +13904,6 @@
         "caps": 13,
         "goals": 0,
         "club": "Al-Faisaly",
-        "number": 22,
         "tier": "core"
       },
       {
@@ -13915,7 +13914,6 @@
         "caps": 0,
         "goals": 0,
         "club": "Al-Salt",
-        "number": 1,
         "tier": "core"
       },
       {
@@ -13926,18 +13924,16 @@
         "caps": 0,
         "goals": 0,
         "club": "Al-Ramtha",
-        "number": 12,
         "tier": "core"
       },
       {
-        "name": "Yazan Al-Arab",
+        "name": "Ihsan Haddad",
         "position": "DEF",
-        "age": 30,
-        "dob": "1996-01-31",
-        "caps": 85,
-        "goals": 3,
-        "club": "FC Seoul",
-        "number": 5,
+        "age": 32,
+        "dob": "1994-02-05",
+        "caps": 96,
+        "goals": 2,
+        "club": "Al-Faisaly",
         "tier": "core"
       },
       {
@@ -13948,83 +13944,26 @@
         "caps": 71,
         "goals": 3,
         "club": "Al-Hussein",
-        "number": 3,
         "tier": "core"
       },
       {
-        "name": "Mohammad Abu Hashish",
-        "position": "DEF",
-        "age": 31,
-        "dob": "1995-05-09",
-        "caps": 58,
-        "goals": 1,
-        "club": "Al-Karma",
-        "number": 2,
-        "tier": "core"
-      },
-      {
-        "name": "Mohannad Abu Taha",
-        "position": "DEF",
-        "age": 23,
-        "dob": "2003-02-02",
-        "caps": 35,
-        "goals": 1,
-        "club": "Neom",
-        "number": 20,
-        "tier": "core"
-      },
-      {
-        "name": "Mohammad Abualnadi",
-        "position": "DEF",
-        "age": 25,
-        "dob": "2001-02-08",
-        "caps": 20,
-        "goals": 0,
-        "club": "Corvinul Hunedoara",
-        "number": 16,
-        "tier": "core"
-      },
-      {
-        "name": "Hadi Al-Hourani",
+        "name": "Husam Abu Dahab",
         "position": "DEF",
         "age": 26,
-        "dob": "2000-03-14",
-        "caps": 10,
-        "goals": 0,
-        "club": "ES Sétif",
-        "tier": "core"
-      },
-      {
-        "name": "Ahmad Assaf",
-        "position": "DEF",
-        "age": 27,
-        "dob": "1999-07-21",
-        "caps": 8,
-        "goals": 0,
-        "club": "Al-Hussein",
-        "number": 17,
-        "tier": "core"
-      },
-      {
-        "name": "Anas Badawi",
-        "position": "DEF",
-        "age": 29,
-        "dob": "1997-09-13",
-        "caps": 4,
+        "dob": "2000-05-13",
+        "caps": 20,
         "goals": 0,
         "club": "Al-Faisaly",
-        "number": 14,
         "tier": "core"
       },
       {
-        "name": "Mohammad Abu Ghoush",
+        "name": "Arafat Al-Haj",
         "position": "DEF",
-        "age": 21,
-        "dob": "2005-07-13",
-        "caps": 2,
+        "age": 23,
+        "dob": "2003-04-17",
+        "caps": 0,
         "goals": 0,
-        "club": "Shabab Al-Ordon",
-        "number": 23,
+        "club": "Al-Wehdat",
         "tier": "core"
       },
       {
@@ -14035,7 +13974,16 @@
         "caps": 0,
         "goals": 0,
         "club": "Al-Faisaly",
-        "number": 4,
+        "tier": "core"
+      },
+      {
+        "name": "Ahmad Ayman",
+        "position": "DEF",
+        "age": 22,
+        "dob": "2004-11-28",
+        "caps": 0,
+        "goals": 0,
+        "club": "Al-Hussein",
         "tier": "core"
       },
       {
@@ -14046,51 +13994,56 @@
         "caps": 74,
         "goals": 3,
         "club": "Al-Faisaly",
-        "number": 8,
         "tier": "core"
       },
       {
-        "name": "Ibrahim Sa'deh",
-        "position": "MID",
-        "age": 26,
-        "dob": "2000-04-27",
-        "caps": 60,
-        "goals": 3,
-        "club": "Al-Karma",
-        "number": 15,
-        "tier": "core"
-      },
-      {
-        "name": "Nizar Al-Rashdan",
+        "name": "Ahmad Assaf",
         "position": "MID",
         "age": 27,
-        "dob": "1999-03-23",
-        "caps": 53,
-        "goals": 5,
-        "club": "Wydad Casablanca",
-        "number": 21,
+        "dob": "1999-07-21",
+        "caps": 8,
+        "goals": 0,
+        "club": "Al-Hussein",
         "tier": "core"
       },
       {
-        "name": "Amer Jamous",
+        "name": "Ali Hajabi",
         "position": "MID",
-        "age": 24,
-        "dob": "2002-07-03",
-        "caps": 22,
-        "goals": 1,
-        "club": "Erbil",
-        "number": 6,
+        "age": 22,
+        "dob": "2004-05-02",
+        "caps": 6,
+        "goals": 0,
+        "club": "Al-Hussein",
         "tier": "core"
       },
       {
-        "name": "Yousef Qashi",
+        "name": "Anas Badawi",
         "position": "MID",
-        "age": 21,
-        "dob": "2005-04-15",
+        "age": 29,
+        "dob": "1997-09-13",
+        "caps": 4,
+        "goals": 0,
+        "club": "Al-Faisaly",
+        "tier": "core"
+      },
+      {
+        "name": "Mahmoud Shawkat",
+        "position": "MID",
+        "age": 31,
+        "dob": "1995-05-20",
         "caps": 4,
         "goals": 0,
         "club": "Al-Hussein",
-        "number": 26,
+        "tier": "core"
+      },
+      {
+        "name": "Mohammad Abu Ghoush",
+        "position": "MID",
+        "age": 21,
+        "dob": "2005-07-13",
+        "caps": 2,
+        "goals": 0,
+        "club": "Shabab Al-Ordon",
         "tier": "core"
       },
       {
@@ -14101,18 +14054,26 @@
         "caps": 1,
         "goals": 0,
         "club": "Al-Faisaly",
-        "number": 25,
         "tier": "core"
       },
       {
-        "name": "Musa Al-Taamari",
-        "position": "FWD",
+        "name": "Ahmad Tha'er",
+        "position": "MID",
         "age": 29,
-        "dob": "1997-06-10",
-        "caps": 98,
-        "goals": 26,
-        "club": "Rennes",
-        "number": 10,
+        "dob": "1997-04-02",
+        "caps": 1,
+        "goals": 0,
+        "club": "Al-Ramtha",
+        "tier": "core"
+      },
+      {
+        "name": "Fadel Haikal",
+        "position": "MID",
+        "age": 26,
+        "dob": "2000-02-14",
+        "caps": 0,
+        "goals": 0,
+        "club": "Al-Faisaly",
         "tier": "core"
       },
       {
@@ -14123,51 +14084,56 @@
         "caps": 94,
         "goals": 9,
         "club": "Al-Hussein",
-        "number": 13,
         "tier": "core"
       },
       {
-        "name": "Ali Olwan",
+        "name": "Ahmad Ersan",
+        "position": "FWD",
+        "age": 31,
+        "dob": "1995-09-28",
+        "caps": 45,
+        "goals": 4,
+        "club": "Al-Faisaly",
+        "tier": "core"
+      },
+      {
+        "name": "Ibrahim Sabra",
+        "position": "FWD",
+        "age": 20,
+        "dob": "2006-02-01",
+        "caps": 9,
+        "goals": 1,
+        "club": "Göztepe",
+        "tier": "core"
+      },
+      {
+        "name": "Abdallah Awad",
         "position": "FWD",
         "age": 26,
-        "dob": "2000-03-26",
-        "caps": 71,
-        "goals": 32,
-        "club": "Al-Sailiya",
-        "number": 9,
+        "dob": "2000-02-19",
+        "caps": 6,
+        "goals": 0,
+        "club": "Al-Wehdat",
         "tier": "core"
       },
       {
-        "name": "Mohammad Abu Zrayq",
-        "position": "FWD",
-        "age": 28,
-        "dob": "1997-12-30",
-        "caps": 45,
-        "goals": 5,
-        "club": "Raja Casablanca",
-        "number": 7,
-        "tier": "core"
-      },
-      {
-        "name": "Odeh Al-Fakhouri",
-        "position": "FWD",
-        "age": 21,
-        "dob": "2005-11-22",
-        "caps": 15,
-        "goals": 1,
-        "club": "Pyramids",
-        "number": 11,
-        "tier": "core"
-      },
-      {
-        "name": "Ali Azaizeh",
+        "name": "Adham Al-Refa'i",
         "position": "FWD",
         "age": 22,
-        "dob": "2004-04-13",
-        "caps": 7,
+        "dob": "2004-06-07",
+        "caps": 0,
         "goals": 0,
-        "club": "MC Alger",
-        "number": 24,
+        "club": "Shabab Al-Ordon",
+        "tier": "core"
+      },
+      {
+        "name": "Seif Darwish",
+        "position": "FWD",
+        "age": 23,
+        "dob": "2003-05-03",
+        "caps": 0,
+        "goals": 0,
+        "club": "Al-Hussein",
         "tier": "core"
       },
       {
@@ -14211,13 +14177,33 @@
         "tier": "extended"
       },
       {
-        "name": "Ihsan Haddad",
+        "name": "Yazan Al-Arab",
         "position": "DEF",
-        "age": 32,
-        "dob": "1994-02-05",
-        "caps": 96,
-        "goals": 2,
-        "club": "Al-Faisaly",
+        "age": 30,
+        "dob": "1996-01-31",
+        "caps": 85,
+        "goals": 3,
+        "club": "FC Seoul",
+        "tier": "extended"
+      },
+      {
+        "name": "Mohammad Abu Hashish",
+        "position": "DEF",
+        "age": 31,
+        "dob": "1995-05-09",
+        "caps": 58,
+        "goals": 1,
+        "club": "Al-Karma",
+        "tier": "extended"
+      },
+      {
+        "name": "Mohannad Abu Taha",
+        "position": "DEF",
+        "age": 23,
+        "dob": "2003-02-02",
+        "caps": 35,
+        "goals": 1,
+        "club": "Neom",
         "tier": "extended"
       },
       {
@@ -14231,13 +14217,13 @@
         "tier": "extended"
       },
       {
-        "name": "Husam Abu Dahab",
+        "name": "Mohammad Abualnadi",
         "position": "DEF",
-        "age": 26,
-        "dob": "2000-05-13",
+        "age": 25,
+        "dob": "2001-02-08",
         "caps": 20,
         "goals": 0,
-        "club": "Al-Faisaly",
+        "club": "Corvinul Hunedoara",
         "tier": "extended"
       },
       {
@@ -14261,13 +14247,43 @@
         "tier": "extended"
       },
       {
-        "name": "Mahmoud Shawkat",
+        "name": "Hadi Al-Hourani",
         "position": "DEF",
-        "age": 31,
-        "dob": "1995-05-20",
-        "caps": 4,
+        "age": 26,
+        "dob": "2000-03-14",
+        "caps": 10,
         "goals": 0,
-        "club": "Al-Hussein",
+        "club": "ES Sétif",
+        "tier": "extended"
+      },
+      {
+        "name": "Ibrahim Sa'deh",
+        "position": "MID",
+        "age": 26,
+        "dob": "2000-04-27",
+        "caps": 60,
+        "goals": 3,
+        "club": "Al-Karma",
+        "tier": "extended"
+      },
+      {
+        "name": "Nizar Al-Rashdan",
+        "position": "MID",
+        "age": 27,
+        "dob": "1999-03-23",
+        "caps": 53,
+        "goals": 5,
+        "club": "Wydad Casablanca",
+        "tier": "extended"
+      },
+      {
+        "name": "Amer Jamous",
+        "position": "MID",
+        "age": 24,
+        "dob": "2002-07-03",
+        "caps": 22,
+        "goals": 1,
+        "club": "Erbil",
         "tier": "extended"
       },
       {
@@ -14281,6 +14297,36 @@
         "tier": "extended"
       },
       {
+        "name": "Yousef Qashi",
+        "position": "MID",
+        "age": 21,
+        "dob": "2005-04-15",
+        "caps": 4,
+        "goals": 0,
+        "club": "Al-Hussein",
+        "tier": "extended"
+      },
+      {
+        "name": "Musa Al-Taamari",
+        "position": "FWD",
+        "age": 29,
+        "dob": "1997-06-10",
+        "caps": 98,
+        "goals": 26,
+        "club": "Rennes",
+        "tier": "extended"
+      },
+      {
+        "name": "Ali Olwan",
+        "position": "FWD",
+        "age": 26,
+        "dob": "2000-03-26",
+        "caps": 71,
+        "goals": 32,
+        "club": "Al-Sailiya",
+        "tier": "extended"
+      },
+      {
         "name": "Baha' Faisal",
         "position": "FWD",
         "age": 31,
@@ -14291,23 +14337,33 @@
         "tier": "extended"
       },
       {
-        "name": "Ahmad Ersan",
+        "name": "Mohammad Abu Zrayq",
         "position": "FWD",
-        "age": 31,
-        "dob": "1995-09-28",
+        "age": 29,
+        "dob": "1997-12-30",
         "caps": 45,
-        "goals": 4,
-        "club": "Al-Faisaly",
+        "goals": 5,
+        "club": "Raja Casablanca",
         "tier": "extended"
       },
       {
-        "name": "Ibrahim Sabra",
+        "name": "Odeh Al-Fakhouri",
         "position": "FWD",
-        "age": 20,
-        "dob": "2006-02-01",
-        "caps": 9,
+        "age": 21,
+        "dob": "2005-11-22",
+        "caps": 15,
         "goals": 1,
-        "club": "Göztepe",
+        "club": "Pyramids",
+        "tier": "extended"
+      },
+      {
+        "name": "Ali Azaizeh",
+        "position": "FWD",
+        "age": 22,
+        "dob": "2004-04-13",
+        "caps": 7,
+        "goals": 0,
+        "club": "MC Alger",
         "tier": "extended"
       },
       {
@@ -14323,7 +14379,7 @@
     ]
   },
   "qat": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Luis García",
     "players": [
@@ -14790,7 +14846,7 @@
     ]
   },
   "sui": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Murat Yakın",
     "players": [
@@ -15210,7 +15266,7 @@
     ]
   },
   "mar": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Walid Regragui",
     "players": [
@@ -15790,7 +15846,7 @@
     ]
   },
   "civ": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Emerse Faé",
     "players": [
@@ -16260,7 +16316,7 @@
     ]
   },
   "jpn": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Hajime Moriyasu",
     "players": [
@@ -16465,7 +16521,7 @@
       {
         "name": "Kaishū Sano",
         "position": "MID",
-        "age": 25,
+        "age": 26,
         "dob": "2000-12-30",
         "caps": 21,
         "goals": 1,
@@ -16774,7 +16830,7 @@
     ]
   },
   "tun": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Faouzi Benzarti",
     "players": [
@@ -17198,7 +17254,7 @@
     ]
   },
   "bel": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Domenico Tedesco",
     "players": [
@@ -17618,7 +17674,7 @@
     ]
   },
   "gha": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Otto Addo",
     "players": [
@@ -17909,7 +17965,7 @@
     ]
   },
   "pan": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Thomas Christiansen",
     "players": [
@@ -18466,7 +18522,7 @@
     ]
   },
   "ury": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Marcelo Bielsa",
     "players": [
@@ -19049,7 +19105,7 @@
     ]
   },
   "sen": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Aliou Cissé",
     "players": [
@@ -19559,7 +19615,7 @@
     ]
   },
   "nor": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Ståle Solbakken",
     "players": [
@@ -19929,7 +19985,7 @@
     ]
   },
   "dza": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Vladimir Petković",
     "players": [
@@ -20401,7 +20457,7 @@
     ]
   },
   "aut": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "status": "preliminary",
     "manager": "Ralf Rangnick",
     "players": [
